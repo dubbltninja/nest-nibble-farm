@@ -95,6 +95,18 @@
       "url": "https://www.amazon.com/dp/B00DL40SG8?th=1"
     },
     {
+      "id": "show-brush",
+      "name": "Goat show brush",
+      "price": "$29.75",
+      "priceValue": 29.75,
+      "listPrice": 39.19,
+      "discountPercent": 24,
+      "band": "under-40",
+      "description": "Weaver Leather wide-range livestock brush.",
+      "image": "assets/lindsey/show-brush.jpg",
+      "url": "https://a.co/d/0f4b6HzJ"
+    },
+    {
       "id": "grooming-kit",
       "name": "12-piece grooming kit",
       "price": "$30.39",
@@ -105,18 +117,6 @@
       "description": "Grooming set with an organizer tote bag, pink and grey.",
       "image": "assets/lindsey/grooming-kit.jpg",
       "url": "https://a.co/d/00FiqAc3"
-    },
-    {
-      "id": "show-brush",
-      "name": "Goat show brush",
-      "price": "$33.30",
-      "priceValue": 33.3,
-      "listPrice": 39.19,
-      "discountPercent": 15,
-      "band": "under-40",
-      "description": "Weaver Leather wide-range livestock brush.",
-      "image": "assets/lindsey/show-brush.jpg",
-      "url": "https://a.co/d/0f4b6HzJ"
     },
     {
       "id": "scratching-brush",
