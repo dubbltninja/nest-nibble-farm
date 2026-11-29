@@ -82,19 +82,6 @@
       "url": "https://a.co/d/0bWTIQ6b"
     },
     {
-      "id": "phone-case",
-      "name": "Phone case",
-      "price": "$16.58",
-      "priceValue": 16.58,
-      "listPrice": 19.99,
-      "discountPercent": 17,
-      "band": "under-40",
-      "description": "My old one is disintegrating. This case looks like my style :)",
-      "image": "assets/christmas/phone-case.jpg",
-      "url": "https://a.co/d/01wnY9WN",
-      "pick": true
-    },
-    {
       "id": "top-gun",
       "name": "Top Gun: Maverick 4K Blu-ray",
       "price": "$16.95",
