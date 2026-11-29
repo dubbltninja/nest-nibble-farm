@@ -393,11 +393,9 @@
     {
       "id": "headphones",
       "name": "FiiO FT1 headphones",
-      "price": "$154.99",
-      "priceValue": 154.99,
+      "price": "$159.99",
+      "priceValue": 159.99,
       "band": "over-100",
-      "listPrice": 164.99,
-      "discountPercent": 6,
       "description": "A premium set of over-ears with solid wood cups and 60mm drivers that excel in sub-bass performance.",
       "image": "assets/christmas/headphones.jpg",
       "url": "https://a.co/d/0LkUe9Q",
