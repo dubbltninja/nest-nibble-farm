@@ -51,8 +51,8 @@
     {
       "id": "command-strips",
       "name": "Command picture hanging strips",
-      "price": "$12.99",
-      "priceValue": 12.99,
+      "price": "$12.60",
+      "priceValue": 12.6,
       "band": "under-40",
       "description": "I go through so many of these for random projects!",
       "image": "assets/christmas/command-strips.jpg",
@@ -266,8 +266,8 @@
     {
       "id": "jack-stands",
       "name": "3-ton jack stands",
-      "price": "$41.81",
-      "priceValue": 41.81,
+      "price": "$41.82",
+      "priceValue": 41.82,
       "band": "mid",
       "description": "A pair of 3-ton stands for garage work.",
       "image": "assets/christmas/jack-stands.jpg",
@@ -381,14 +381,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$159.99",
-      "priceValue": 159.99,
+      "price": "$153.04",
+      "priceValue": 153.04,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 5
+      "discountPercent": 9
     },
     {
       "id": "headphones",
