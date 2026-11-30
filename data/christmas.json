@@ -37,6 +37,16 @@
       "discountPercent": 38
     },
     {
+      "id": "command-strips",
+      "name": "Command picture hanging strips",
+      "price": "$12.60",
+      "priceValue": 12.6,
+      "band": "under-40",
+      "description": "I go through so many of these for random projects!",
+      "image": "assets/christmas/command-strips.jpg",
+      "url": "https://a.co/d/cdgQS5M"
+    },
+    {
       "id": "screwdriver",
       "name": "iFixit Minnow screwdriver kit",
       "price": "$12.71",
@@ -47,16 +57,6 @@
       "url": "https://a.co/d/08bqzeGU",
       "listPrice": 14.95,
       "discountPercent": 15
-    },
-    {
-      "id": "command-strips",
-      "name": "Command picture hanging strips",
-      "price": "$12.60",
-      "priceValue": 12.6,
-      "band": "under-40",
-      "description": "I go through so many of these for random projects!",
-      "image": "assets/christmas/command-strips.jpg",
-      "url": "https://a.co/d/cdgQS5M"
     },
     {
       "id": "blade-runner",
@@ -74,9 +74,11 @@
     {
       "id": "micro-sd",
       "name": "Patriot 64GB microSD card",
-      "price": "$13.49",
-      "priceValue": 13.49,
+      "price": "$12.99",
+      "priceValue": 12.99,
       "band": "under-40",
+      "listPrice": 13.99,
+      "discountPercent": 7,
       "description": "64GB storage card for a farm camera.",
       "image": "assets/christmas/micro-sd.jpg",
       "url": "https://a.co/d/0bWTIQ6b"
@@ -381,14 +383,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$153.04",
-      "priceValue": 153.04,
+      "price": "$140.00",
+      "priceValue": 140.0,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 9
+      "discountPercent": 17
     },
     {
       "id": "headphones",
