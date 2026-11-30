@@ -37,16 +37,6 @@
       "discountPercent": 38
     },
     {
-      "id": "command-strips",
-      "name": "Command picture hanging strips",
-      "price": "$12.60",
-      "priceValue": 12.6,
-      "band": "under-40",
-      "description": "I go through so many of these for random projects!",
-      "image": "assets/christmas/command-strips.jpg",
-      "url": "https://a.co/d/cdgQS5M"
-    },
-    {
       "id": "screwdriver",
       "name": "iFixit Minnow screwdriver kit",
       "price": "$12.71",
@@ -57,6 +47,16 @@
       "url": "https://a.co/d/08bqzeGU",
       "listPrice": 14.95,
       "discountPercent": 15
+    },
+    {
+      "id": "command-strips",
+      "name": "Command picture hanging strips",
+      "price": "$12.99",
+      "priceValue": 12.99,
+      "band": "under-40",
+      "description": "I go through so many of these for random projects!",
+      "image": "assets/christmas/command-strips.jpg",
+      "url": "https://a.co/d/cdgQS5M"
     },
     {
       "id": "blade-runner",
@@ -186,8 +186,8 @@
     {
       "id": "fiskars-axe",
       "name": "Fiskars X14 hatchet",
-      "price": "$29.14",
-      "priceValue": 29.14,
+      "price": "$29.17",
+      "priceValue": 29.17,
       "band": "under-40",
       "description": "14\" camping hatchet I've been wanting for a while.",
       "image": "assets/christmas/fiskars-axe.jpg",
@@ -381,14 +381,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$150.45",
-      "priceValue": 150.45,
+      "price": "$159.99",
+      "priceValue": 159.99,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 11
+      "discountPercent": 5
     },
     {
       "id": "headphones",
