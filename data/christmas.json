@@ -204,8 +204,8 @@
     {
       "id": "hose-connect",
       "name": "Brass hose quick connects",
-      "price": "$35.99",
-      "priceValue": 35.99,
+      "price": "$34.99",
+      "priceValue": 34.99,
       "band": "under-40",
       "description": "Full-flow 3/4-inch brass quick connect set: 3 male + 1 female.",
       "image": "assets/christmas/hose-connect-3m1f.jpg",
@@ -266,14 +266,12 @@
     {
       "id": "laser-level",
       "name": "Laser level",
-      "price": "$41.99",
-      "priceValue": 41.99,
+      "price": "$49.97",
+      "priceValue": 49.97,
       "band": "mid",
       "description": "Pocket green laser for hanging pictures and home DIY.",
       "image": "assets/christmas/laser-level.jpg",
-      "url": "https://a.co/d/042W5ovt",
-      "listPrice": 49.97,
-      "discountPercent": 16
+      "url": "https://a.co/d/042W5ovt"
     },
     {
       "id": "red-dot",
@@ -315,8 +313,8 @@
     {
       "id": "floor-lamp",
       "name": "Floor lamp (natural wood)",
-      "price": "$69.99",
-      "priceValue": 69.99,
+      "price": "$64.99",
+      "priceValue": 64.99,
       "band": "mid",
       "description": "Modern wood shelf lamp that matches our other one to light up the other side of our living room.",
       "image": "assets/christmas/floor-lamp.jpg",
@@ -379,14 +377,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$144.43",
-      "priceValue": 144.43,
+      "price": "$142.15",
+      "priceValue": 142.15,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 15
+      "discountPercent": 16
     },
     {
       "id": "headphones",
@@ -402,8 +400,8 @@
     {
       "id": "inverter",
       "name": "36V 1800W golf cart inverter",
-      "price": "$174.93",
-      "priceValue": 174.93,
+      "price": "$180.09",
+      "priceValue": 180.09,
       "band": "over-100",
       "description": "Would turn the golf cart into a mobile power station, or a home power backup in a pinch.",
       "image": "assets/christmas/inverter.jpg?v=2",
