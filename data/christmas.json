@@ -3,11 +3,9 @@
     {
       "id": "cart-keys",
       "name": "Golf cart keys",
-      "price": "$3.75",
-      "priceValue": 3.75,
+      "price": "$4.69",
+      "priceValue": 4.69,
       "band": "under-40",
-      "listPrice": 4.69,
-      "discountPercent": 20,
       "description": "Two replacement ignition keys for an E-Z-Go TXT.",
       "image": "assets/christmas/cart-keys.jpg",
       "url": "https://a.co/d/05O0SYCg"
@@ -59,19 +57,6 @@
       "discountPercent": 15
     },
     {
-      "id": "blade-runner",
-      "name": "Blade Runner 2049 4K Blu-ray",
-      "price": "$12.99",
-      "priceValue": 12.99,
-      "listPrice": 17.53,
-      "discountPercent": 26,
-      "band": "under-40",
-      "description": "4K disc of one of my favorite sci-fi movies to add to the shelf.",
-      "image": "assets/christmas/blade-runner.jpg",
-      "url": "https://www.amazon.com/dp/B075DQGW92/",
-      "pick": true
-    },
-    {
       "id": "micro-sd",
       "name": "Patriot 64GB microSD card",
       "price": "$12.99",
@@ -84,16 +69,17 @@
       "url": "https://a.co/d/0bWTIQ6b"
     },
     {
-      "id": "top-gun",
-      "name": "Top Gun: Maverick 4K Blu-ray",
-      "price": "$16.95",
-      "priceValue": 16.95,
-      "listPrice": 19.95,
-      "discountPercent": 15,
+      "id": "blade-runner",
+      "name": "Blade Runner 2049 4K Blu-ray",
+      "price": "$14.99",
+      "priceValue": 14.99,
       "band": "under-40",
-      "description": "4K disc of Maverick, another one of my favorites.",
-      "image": "assets/christmas/top-gun.jpg",
-      "url": "https://www.amazon.com/dp/B09Y896LW1/"
+      "description": "4K disc of one of my favorite sci-fi movies to add to the shelf.",
+      "image": "assets/christmas/blade-runner.jpg",
+      "url": "https://www.amazon.com/dp/B075DQGW92/",
+      "pick": true,
+      "listPrice": 17.53,
+      "discountPercent": 14
     },
     {
       "id": "hose-valves",
@@ -116,6 +102,16 @@
       "url": "https://a.co/d/00RrbzHz"
     },
     {
+      "id": "top-gun",
+      "name": "Top Gun: Maverick 4K Blu-ray",
+      "price": "$19.95",
+      "priceValue": 19.95,
+      "band": "under-40",
+      "description": "4K disc of Maverick, another one of my favorites.",
+      "image": "assets/christmas/top-gun.jpg",
+      "url": "https://www.amazon.com/dp/B09Y896LW1/"
+    },
+    {
       "id": "space-odyssey",
       "name": "2001: A Space Odyssey remaster 4K Blu-ray",
       "price": "$19.99",
@@ -124,19 +120,6 @@
       "description": "Still never seen it. What better way than with a 4K disc :)",
       "image": "assets/christmas/space-odyssey.jpg",
       "url": "https://www.amazon.com/dp/B07KH8W76F/"
-    },
-    {
-      "id": "build-plate",
-      "name": "Super tack build plate for 3D printing",
-      "price": "$21.59",
-      "priceValue": 21.59,
-      "listPrice": 26.99,
-      "discountPercent": 20,
-      "coupon": true,
-      "band": "under-40",
-      "description": "CryoGrip frostbite plate for more reliable prints.",
-      "image": "assets/christmas/build-plate.jpg",
-      "url": "https://www.amazon.com/dp/B0DPL5Z6TS/"
     },
     {
       "id": "tweezers",
@@ -162,28 +145,14 @@
       "coupon": true
     },
     {
-      "id": "utility-knife",
-      "name": "WORKPRO titanium utility knife",
-      "price": "$27.99",
-      "priceValue": 27.99,
+      "id": "build-plate",
+      "name": "Super tack build plate for 3D printing",
+      "price": "$26.99",
+      "priceValue": 26.99,
       "band": "under-40",
-      "listPrice": 34.99,
-      "discountPercent": 20,
-      "description": "Folding titanium box cutter with quick-change blades and 10 spares.",
-      "image": "assets/christmas/utility-knife.jpg",
-      "url": "https://a.co/d/06A5NLav"
-    },
-    {
-      "id": "bath-mat",
-      "name": "Stone bath mat",
-      "price": "$28.48",
-      "priceValue": 28.48,
-      "band": "under-40",
-      "listPrice": 49.99,
-      "discountPercent": 43,
-      "description": "Quick-drying stone bath mat to put under the dog water bowl. I'm happy with whatever color/design is cheapest.",
-      "image": "assets/christmas/bath-mat.jpg",
-      "url": "https://a.co/d/0fiyYlx6"
+      "description": "CryoGrip frostbite plate for more reliable prints.",
+      "image": "assets/christmas/build-plate.jpg",
+      "url": "https://www.amazon.com/dp/B0DPL5Z6TS/"
     },
     {
       "id": "fiskars-axe",
@@ -196,46 +165,34 @@
       "url": "https://www.amazon.com/dp/B0FSJWZ8TC"
     },
     {
-      "id": "smart-outlets",
-      "name": "Smart outlets with power monitoring",
-      "price": "$29.59",
-      "priceValue": 29.59,
-      "listPrice": 36.99,
-      "discountPercent": 20,
+      "id": "bath-mat",
+      "name": "Stone bath mat",
+      "price": "$29.99",
+      "priceValue": 29.99,
       "band": "under-40",
-      "description": "Wi-Fi plugs that track wattage to help me keep tabs on energy efficiency.",
-      "image": "assets/christmas/smart-outlets.jpg",
-      "url": "https://www.amazon.com/dp/B0CKM8CF7N/"
+      "description": "Quick-drying stone bath mat to put under the dog water bowl. I'm happy with whatever color/design is cheapest.",
+      "image": "assets/christmas/bath-mat.jpg",
+      "url": "https://a.co/d/0fiyYlx6",
+      "listPrice": 49.99,
+      "discountPercent": 40
     },
     {
-      "id": "power-bank",
-      "name": "Wireless power bank",
+      "id": "utility-knife",
+      "name": "WORKPRO titanium utility knife",
       "price": "$31.99",
       "priceValue": 31.99,
-      "listPrice": 39.99,
-      "discountPercent": 20,
       "band": "under-40",
-      "description": "Magnetic 10,000 mAh charger for phone and watch.",
-      "image": "assets/christmas/power-bank.jpg",
-      "url": "https://a.co/d/0cyE2lfe"
-    },
-    {
-      "id": "laser-level",
-      "name": "Laser level",
-      "price": "$33.20",
-      "priceValue": 33.2,
-      "listPrice": 49.97,
-      "discountPercent": 34,
-      "band": "under-40",
-      "description": "Pocket green laser for hanging pictures and home DIY.",
-      "image": "assets/christmas/laser-level.jpg",
-      "url": "https://a.co/d/042W5ovt"
+      "description": "Folding titanium box cutter with quick-change blades and 10 spares.",
+      "image": "assets/christmas/utility-knife.jpg",
+      "url": "https://a.co/d/06A5NLav",
+      "listPrice": 34.99,
+      "discountPercent": 9
     },
     {
       "id": "hose-connect",
       "name": "Brass hose quick connects",
-      "price": "$34.99",
-      "priceValue": 34.99,
+      "price": "$35.99",
+      "priceValue": 35.99,
       "band": "under-40",
       "description": "Full-flow 3/4-inch brass quick connect set: 3 male + 1 female.",
       "image": "assets/christmas/hose-connect-3m1f.jpg",
@@ -254,16 +211,34 @@
       "url": "https://a.co/d/2H11axZ"
     },
     {
+      "id": "smart-outlets",
+      "name": "Smart outlets with power monitoring",
+      "price": "$36.99",
+      "priceValue": 36.99,
+      "band": "under-40",
+      "description": "Wi-Fi plugs that track wattage to help me keep tabs on energy efficiency.",
+      "image": "assets/christmas/smart-outlets.jpg",
+      "url": "https://www.amazon.com/dp/B0CKM8CF7N/"
+    },
+    {
       "id": "coffee-canister",
       "name": "Coffee storage container",
-      "price": "$37.40",
-      "priceValue": 37.4,
-      "listPrice": 44.0,
-      "discountPercent": 15,
+      "price": "$39.00",
+      "priceValue": 39.0,
       "band": "under-40",
       "description": "Glass canister that evacuates excess oxygen to keep coffee beans fresh.",
       "image": "assets/christmas/coffee-canister.jpg",
       "url": "https://a.co/d/09rlJBXU"
+    },
+    {
+      "id": "power-bank",
+      "name": "Wireless power bank",
+      "price": "$39.99",
+      "priceValue": 39.99,
+      "band": "under-40",
+      "description": "Magnetic 10,000 mAh charger for phone and watch.",
+      "image": "assets/christmas/power-bank.jpg",
+      "url": "https://a.co/d/0cyE2lfe"
     },
     {
       "id": "jack-stands",
@@ -274,6 +249,18 @@
       "description": "A pair of 3-ton stands for garage work.",
       "image": "assets/christmas/jack-stands.jpg",
       "url": "https://a.co/d/9dq2bI3"
+    },
+    {
+      "id": "laser-level",
+      "name": "Laser level",
+      "price": "$41.99",
+      "priceValue": 41.99,
+      "band": "mid",
+      "description": "Pocket green laser for hanging pictures and home DIY.",
+      "image": "assets/christmas/laser-level.jpg",
+      "url": "https://a.co/d/042W5ovt",
+      "listPrice": 49.97,
+      "discountPercent": 16
     },
     {
       "id": "red-dot",
@@ -311,18 +298,6 @@
       "url": "https://a.co/d/0a0nZCce",
       "options": "Color: Brown",
       "pick": true
-    },
-    {
-      "id": "knife-case",
-      "name": "Knife display case (walnut, 17-slot)",
-      "price": "$69.93",
-      "priceValue": 69.93,
-      "listPrice": 89.66,
-      "discountPercent": 22,
-      "band": "mid",
-      "description": "Walnut storage box to display my pocket knife collection.",
-      "image": "assets/christmas/knife-case.jpg",
-      "url": "https://a.co/d/0itBJRjD"
     },
     {
       "id": "floor-lamp",
@@ -369,12 +344,20 @@
       ]
     },
     {
+      "id": "knife-case",
+      "name": "Knife display case (walnut, 17-slot)",
+      "price": "$89.66",
+      "priceValue": 89.66,
+      "band": "mid",
+      "description": "Walnut storage box to display my pocket knife collection.",
+      "image": "assets/christmas/knife-case.jpg",
+      "url": "https://a.co/d/0itBJRjD"
+    },
+    {
       "id": "flashlight",
       "name": "Wuben X1 Pro flashlight",
-      "price": "$111.99",
-      "priceValue": 111.99,
-      "listPrice": 139.99,
-      "discountPercent": 20,
+      "price": "$139.99",
+      "priceValue": 139.99,
       "band": "over-100",
       "description": "Flat high-output flashlight, about 12,300 lumens, USB-C rechargeable.",
       "image": "assets/christmas/flashlight.jpg",
@@ -383,14 +366,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$140.00",
-      "priceValue": 140.0,
+      "price": "$144.43",
+      "priceValue": 144.43,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 17
+      "discountPercent": 15
     },
     {
       "id": "headphones",

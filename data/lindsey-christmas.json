@@ -29,10 +29,8 @@
     {
       "id": "pet-hair-gloves",
       "name": "Pet hair gloves",
-      "price": "$9.74",
-      "priceValue": 9.74,
-      "listPrice": 12.99,
-      "discountPercent": 25,
+      "price": "$12.99",
+      "priceValue": 12.99,
       "band": "under-40",
       "description": "2-pack deshedding gloves for dogs and cats.",
       "image": "assets/lindsey/pet-hair-gloves.jpg",
@@ -85,10 +83,8 @@
     {
       "id": "show-comb",
       "name": "Weaver show comb (black)",
-      "price": "$23.79",
-      "priceValue": 23.79,
-      "listPrice": 27.99,
-      "discountPercent": 15,
+      "price": "$27.99",
+      "priceValue": 27.99,
       "band": "under-40",
       "description": "Weaver Leather livestock show comb. Doesn't need to be this exact one if you can find any that are cheaper.",
       "image": "assets/lindsey/show-comb.jpg",
@@ -109,10 +105,8 @@
     {
       "id": "grooming-kit",
       "name": "12-piece grooming kit",
-      "price": "$30.39",
-      "priceValue": 30.39,
-      "listPrice": 37.99,
-      "discountPercent": 20,
+      "price": "$39.99",
+      "priceValue": 39.99,
       "band": "under-40",
       "description": "Grooming set with an organizer tote bag, pink and grey.",
       "image": "assets/lindsey/grooming-kit.jpg",
@@ -121,11 +115,9 @@
     {
       "id": "scratching-brush",
       "name": "Livestock scratching brushes (4-pack)",
-      "price": "$36.79",
-      "priceValue": 36.79,
-      "listPrice": 45.99,
-      "discountPercent": 20,
-      "band": "under-40",
+      "price": "$45.99",
+      "priceValue": 45.99,
+      "band": "mid",
       "description": "Wall-mount scratchers for goats and cows.",
       "image": "assets/lindsey/scratching-brush.jpg",
       "url": "https://a.co/d/0itDApiB"
@@ -178,14 +170,14 @@
     {
       "id": "bathroom-cabinet",
       "name": "Bathroom storage cabinet",
-      "price": "$89.29",
-      "priceValue": 89.29,
-      "listPrice": 109.99,
-      "discountPercent": 19,
+      "price": "$93.49",
+      "priceValue": 93.49,
       "band": "mid",
       "description": "Tall storage cabinet with barn doors and a drawer.",
       "image": "assets/lindsey/bathroom-cabinet.jpg",
-      "url": "https://a.co/d/0iAtMemW"
+      "url": "https://a.co/d/0iAtMemW",
+      "listPrice": 109.99,
+      "discountPercent": 15
     },
     {
       "id": "willa-booties",
