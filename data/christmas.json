@@ -69,6 +69,19 @@
       "url": "https://a.co/d/0bWTIQ6b"
     },
     {
+      "id": "fastener-pouch",
+      "name": "Power Pro fastener pouch",
+      "price": "$12.99",
+      "priceValue": 12.99,
+      "band": "under-40",
+      "description": "Spring-loaded clip-on pouch for screws, nails, and small fasteners.",
+      "image": "assets/christmas/fastener-pouch.jpg",
+      "url": "https://a.co/d/0c935hyr",
+      "options": "Size: Small",
+      "listPrice": 14.97,
+      "discountPercent": 13
+    },
+    {
       "id": "blade-runner",
       "name": "Blade Runner 2049 4K Blu-ray",
       "price": "$14.99",
