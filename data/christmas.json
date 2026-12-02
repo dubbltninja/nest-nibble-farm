@@ -57,6 +57,19 @@
       "discountPercent": 15
     },
     {
+      "id": "fastener-pouch",
+      "name": "Power Pro fastener pouch",
+      "price": "$12.98",
+      "priceValue": 12.98,
+      "band": "under-40",
+      "description": "Spring-loaded clip-on pouch for screws, nails, and small fasteners.",
+      "image": "assets/christmas/fastener-pouch.jpg",
+      "url": "https://a.co/d/0c935hyr",
+      "options": "Size: Small",
+      "listPrice": 14.97,
+      "discountPercent": 13
+    },
+    {
       "id": "micro-sd",
       "name": "Patriot 64GB microSD card",
       "price": "$12.99",
@@ -67,19 +80,6 @@
       "description": "64GB storage card for a farm camera.",
       "image": "assets/christmas/micro-sd.jpg",
       "url": "https://a.co/d/0bWTIQ6b"
-    },
-    {
-      "id": "fastener-pouch",
-      "name": "Power Pro fastener pouch",
-      "price": "$12.99",
-      "priceValue": 12.99,
-      "band": "under-40",
-      "description": "Spring-loaded clip-on pouch for screws, nails, and small fasteners.",
-      "image": "assets/christmas/fastener-pouch.jpg",
-      "url": "https://a.co/d/0c935hyr",
-      "options": "Size: Small",
-      "listPrice": 14.97,
-      "discountPercent": 13
     },
     {
       "id": "blade-runner",
@@ -391,14 +391,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$144.43",
-      "priceValue": 144.43,
+      "price": "$134.23",
+      "priceValue": 134.23,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 15
+      "discountPercent": 21
     },
     {
       "id": "headphones",
