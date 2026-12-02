@@ -158,6 +158,17 @@
       "coupon": true
     },
     {
+      "id": "kizer-buddy",
+      "name": "Kizer Buddy fixed blade",
+      "price": "$26.49",
+      "priceValue": 26.49,
+      "band": "under-40",
+      "description": "3-inch AEB-L fixed blade with a white acrylic handle and Kydex sheath.",
+      "image": "assets/christmas/kizer-buddy.jpg",
+      "url": "https://a.co/d/00B63you",
+      "options": "Color: White"
+    },
+    {
       "id": "build-plate",
       "name": "Super tack build plate for 3D printing",
       "price": "$26.99",
