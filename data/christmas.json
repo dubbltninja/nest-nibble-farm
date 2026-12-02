@@ -181,8 +181,8 @@
     {
       "id": "fiskars-axe",
       "name": "Fiskars X14 hatchet",
-      "price": "$29.17",
-      "priceValue": 29.17,
+      "price": "$29.26",
+      "priceValue": 29.26,
       "band": "under-40",
       "description": "14\" camping hatchet I've been wanting for a while.",
       "image": "assets/christmas/fiskars-axe.jpg",
@@ -215,8 +215,8 @@
     {
       "id": "hose-connect",
       "name": "Brass hose quick connects",
-      "price": "$34.99",
-      "priceValue": 34.99,
+      "price": "$35.99",
+      "priceValue": 35.99,
       "band": "under-40",
       "description": "Full-flow 3/4-inch brass quick connect set: 3 male + 1 female.",
       "image": "assets/christmas/hose-connect-3m1f.jpg",
@@ -267,8 +267,8 @@
     {
       "id": "jack-stands",
       "name": "3-ton jack stands",
-      "price": "$41.82",
-      "priceValue": 41.82,
+      "price": "$44.47",
+      "priceValue": 44.47,
       "band": "mid",
       "description": "A pair of 3-ton stands for garage work.",
       "image": "assets/christmas/jack-stands.jpg",
@@ -368,34 +368,37 @@
     {
       "id": "knife-case",
       "name": "Knife display case (walnut, 17-slot)",
-      "price": "$89.66",
-      "priceValue": 89.66,
+      "price": "$85.18",
+      "priceValue": 85.18,
       "band": "mid",
       "description": "Walnut storage box to display my pocket knife collection.",
       "image": "assets/christmas/knife-case.jpg",
-      "url": "https://a.co/d/0itBJRjD"
+      "url": "https://a.co/d/0itBJRjD",
+      "coupon": true
     },
     {
       "id": "flashlight",
       "name": "Wuben X1 Pro flashlight",
-      "price": "$139.99",
-      "priceValue": 139.99,
+      "price": "$125.99",
+      "priceValue": 125.99,
       "band": "over-100",
       "description": "Flat high-output flashlight, about 12,300 lumens, USB-C rechargeable.",
       "image": "assets/christmas/flashlight.jpg",
-      "url": "https://a.co/d/03XNw0J5"
+      "url": "https://a.co/d/03XNw0J5",
+      "listPrice": 139.99,
+      "discountPercent": 10
     },
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$142.15",
-      "priceValue": 142.15,
+      "price": "$144.43",
+      "priceValue": 144.43,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 16
+      "discountPercent": 15
     },
     {
       "id": "headphones",
