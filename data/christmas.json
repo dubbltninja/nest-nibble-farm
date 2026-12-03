@@ -23,6 +23,18 @@
       "discountPercent": 7
     },
     {
+      "id": "command-strips",
+      "name": "Command picture hanging strips",
+      "price": "$11.99",
+      "priceValue": 11.99,
+      "band": "under-40",
+      "description": "I go through so many of these for random projects!",
+      "image": "assets/christmas/command-strips.jpg",
+      "url": "https://a.co/d/cdgQS5M",
+      "listPrice": 12.73,
+      "discountPercent": 6
+    },
+    {
       "id": "dungeon-crawler-carl",
       "name": "Dungeon Crawler Carl (paperback)",
       "price": "$12.48",
@@ -33,16 +45,6 @@
       "url": "https://www.amazon.com/dp/0593820258",
       "listPrice": 20.0,
       "discountPercent": 38
-    },
-    {
-      "id": "command-strips",
-      "name": "Command picture hanging strips",
-      "price": "$12.60",
-      "priceValue": 12.6,
-      "band": "under-40",
-      "description": "I go through so many of these for random projects!",
-      "image": "assets/christmas/command-strips.jpg",
-      "url": "https://a.co/d/cdgQS5M"
     },
     {
       "id": "screwdriver",
@@ -57,19 +59,6 @@
       "discountPercent": 15
     },
     {
-      "id": "fastener-pouch",
-      "name": "Power Pro fastener pouch",
-      "price": "$12.98",
-      "priceValue": 12.98,
-      "band": "under-40",
-      "description": "Spring-loaded clip-on pouch for screws, nails, and small fasteners.",
-      "image": "assets/christmas/fastener-pouch.jpg",
-      "url": "https://a.co/d/0c935hyr",
-      "options": "Size: Small",
-      "listPrice": 14.97,
-      "discountPercent": 13
-    },
-    {
       "id": "micro-sd",
       "name": "Patriot 64GB microSD card",
       "price": "$12.99",
@@ -80,6 +69,19 @@
       "description": "64GB storage card for a farm camera.",
       "image": "assets/christmas/micro-sd.jpg",
       "url": "https://a.co/d/0bWTIQ6b"
+    },
+    {
+      "id": "fastener-pouch",
+      "name": "Power Pro fastener pouch",
+      "price": "$13.18",
+      "priceValue": 13.18,
+      "band": "under-40",
+      "description": "Spring-loaded clip-on pouch for screws, nails, and small fasteners.",
+      "image": "assets/christmas/fastener-pouch.jpg",
+      "url": "https://a.co/d/0c935hyr",
+      "options": "Size: Small",
+      "listPrice": 14.97,
+      "discountPercent": 12
     },
     {
       "id": "blade-runner",
@@ -112,7 +114,9 @@
       "band": "under-40",
       "description": "Rubber-coated heavy-duty hooks to help keep my tools organized.",
       "image": "assets/christmas/garage-hooks.jpg",
-      "url": "https://a.co/d/00RrbzHz"
+      "url": "https://a.co/d/00RrbzHz",
+      "listPrice": 19.89,
+      "discountPercent": 5
     },
     {
       "id": "top-gun",
@@ -350,8 +354,8 @@
       "price": "$82.95",
       "priceValue": 82.95,
       "band": "mid",
-      "listPrice": 113.04,
-      "discountPercent": 27,
+      "listPrice": 119.0,
+      "discountPercent": 30,
       "description": "Brushless blower kit with a large battery. Amazon Renewed makes it much cheaper at ~$83 if available.",
       "image": "assets/christmas/leaf-blower.jpg",
       "url": "https://a.co/d/0fe3dCtV",
@@ -392,14 +396,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$140.03",
-      "priceValue": 140.03,
+      "price": "$144.43",
+      "priceValue": 144.43,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 17
+      "discountPercent": 15
     },
     {
       "id": "headphones",

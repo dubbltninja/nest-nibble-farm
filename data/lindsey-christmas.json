@@ -91,10 +91,8 @@
     {
       "id": "show-brush",
       "name": "Goat show brush",
-      "price": "$29.75",
-      "priceValue": 29.75,
-      "listPrice": 39.19,
-      "discountPercent": 24,
+      "price": "$39.19",
+      "priceValue": 39.19,
       "band": "under-40",
       "description": "Weaver Leather wide-range livestock brush.",
       "image": "assets/lindsey/show-brush.jpg",
