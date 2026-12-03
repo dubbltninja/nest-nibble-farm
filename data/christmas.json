@@ -147,17 +147,6 @@
       "url": "https://a.co/d/07oHE90l"
     },
     {
-      "id": "dosing-funnel",
-      "name": "Steel coffee dosing funnel",
-      "price": "$25.49",
-      "priceValue": 25.49,
-      "band": "under-40",
-      "description": "I've had my eye on this premium funnel for a while, which is much nicer than the plastic one I use.",
-      "image": "assets/christmas/dosing-funnel.jpg",
-      "url": "https://www.amazon.com/dp/B08WLN3JXY/",
-      "coupon": true
-    },
-    {
       "id": "kizer-buddy",
       "name": "Kizer Buddy fixed blade",
       "price": "$26.49",
@@ -181,12 +170,22 @@
     {
       "id": "fiskars-axe",
       "name": "Fiskars X14 hatchet",
-      "price": "$29.26",
-      "priceValue": 29.26,
+      "price": "$29.24",
+      "priceValue": 29.24,
       "band": "under-40",
       "description": "14\" camping hatchet I've been wanting for a while.",
       "image": "assets/christmas/fiskars-axe.jpg",
       "url": "https://www.amazon.com/dp/B0FSJWZ8TC"
+    },
+    {
+      "id": "dosing-funnel",
+      "name": "Steel coffee dosing funnel",
+      "price": "$29.99",
+      "priceValue": 29.99,
+      "band": "under-40",
+      "description": "I've had my eye on this premium funnel for a while, which is much nicer than the plastic one I use.",
+      "image": "assets/christmas/dosing-funnel.jpg",
+      "url": "https://www.amazon.com/dp/B08WLN3JXY/"
     },
     {
       "id": "bath-mat",
@@ -267,9 +266,9 @@
     {
       "id": "jack-stands",
       "name": "3-ton jack stands",
-      "price": "$44.47",
-      "priceValue": 44.47,
-      "band": "mid",
+      "price": "$39.99",
+      "priceValue": 39.99,
+      "band": "under-40",
       "description": "A pair of 3-ton stands for garage work.",
       "image": "assets/christmas/jack-stands.jpg",
       "url": "https://a.co/d/9dq2bI3"
@@ -329,7 +328,9 @@
       "band": "mid",
       "description": "Modern wood shelf lamp that matches our other one to light up the other side of our living room.",
       "image": "assets/christmas/floor-lamp.jpg",
-      "url": "https://a.co/d/fFRGPAW"
+      "url": "https://a.co/d/fFRGPAW",
+      "listPrice": 69.99,
+      "discountPercent": 7
     },
     {
       "id": "oscillating-tool",
@@ -391,14 +392,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$134.23",
-      "priceValue": 134.23,
+      "price": "$140.03",
+      "priceValue": 140.03,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 21
+      "discountPercent": 17
     },
     {
       "id": "headphones",
