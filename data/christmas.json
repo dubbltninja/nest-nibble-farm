@@ -105,7 +105,6 @@
       "description": "4K disc of one of my favorite sci-fi movies to add to the shelf.",
       "image": "assets/christmas/blade-runner.jpg",
       "url": "https://www.amazon.com/dp/B075DQGW92/",
-      "pick": true,
       "listPrice": 17.53,
       "discountPercent": 14
     },
@@ -323,8 +322,7 @@
       "band": "mid",
       "description": "Compact motion-awake red dot for my .22.",
       "image": "assets/christmas/red-dot.jpg",
-      "url": "https://a.co/d/0a5807ts",
-      "pick": true
+      "url": "https://a.co/d/0a5807ts"
     },
     {
       "id": "glove-box",
@@ -347,8 +345,7 @@
       "description": "The design of this high quality EDC pocket knife really speaks to me.",
       "image": "assets/christmas/kizer-knife.jpg",
       "url": "https://a.co/d/0a0nZCce",
-      "options": "Color: Brown",
-      "pick": true
+      "options": "Color: Brown"
     },
     {
       "id": "floor-lamp",
@@ -439,8 +436,7 @@
       "band": "over-100",
       "description": "A premium set of over-ears with solid wood cups and 60mm drivers that excel in sub-bass performance.",
       "image": "assets/christmas/headphones.jpg",
-      "url": "https://a.co/d/0LkUe9Q",
-      "pick": true
+      "url": "https://a.co/d/0LkUe9Q"
     },
     {
       "id": "inverter",
@@ -450,8 +446,7 @@
       "band": "over-100",
       "description": "Would turn the golf cart into a mobile power station, or a home power backup in a pinch.",
       "image": "assets/christmas/inverter.jpg?v=2",
-      "url": "https://a.co/d/00diPMW9",
-      "pick": true
+      "url": "https://a.co/d/00diPMW9"
     },
     {
       "id": "tires",
