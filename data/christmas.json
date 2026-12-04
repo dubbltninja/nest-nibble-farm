@@ -23,18 +23,6 @@
       "discountPercent": 7
     },
     {
-      "id": "command-strips",
-      "name": "Command picture hanging strips",
-      "price": "$11.99",
-      "priceValue": 11.99,
-      "band": "under-40",
-      "description": "I go through so many of these for random projects!",
-      "image": "assets/christmas/command-strips.jpg",
-      "url": "https://a.co/d/cdgQS5M",
-      "listPrice": 12.73,
-      "discountPercent": 6
-    },
-    {
       "id": "dungeon-crawler-carl",
       "name": "Dungeon Crawler Carl (paperback)",
       "price": "$12.48",
@@ -139,16 +127,6 @@
       "description": "4K disc of Maverick, another one of my favorites.",
       "image": "assets/christmas/top-gun.jpg",
       "url": "https://www.amazon.com/dp/B09Y896LW1/"
-    },
-    {
-      "id": "space-odyssey",
-      "name": "2001: A Space Odyssey remaster 4K Blu-ray",
-      "price": "$19.99",
-      "priceValue": 19.99,
-      "band": "under-40",
-      "description": "Still never seen it. What better way than with a 4K disc :)",
-      "image": "assets/christmas/space-odyssey.jpg",
-      "url": "https://www.amazon.com/dp/B07KH8W76F/"
     },
     {
       "id": "tweezers",
@@ -280,16 +258,6 @@
       "url": "https://a.co/d/0cyE2lfe"
     },
     {
-      "id": "jack-stands",
-      "name": "3-ton jack stands",
-      "price": "$39.99",
-      "priceValue": 39.99,
-      "band": "under-40",
-      "description": "A pair of 3-ton stands for garage work.",
-      "image": "assets/christmas/jack-stands.jpg",
-      "url": "https://a.co/d/9dq2bI3"
-    },
-    {
       "id": "govee-floor-lamp",
       "name": "Govee smart floor lamp",
       "price": "$49.00",
@@ -405,18 +373,6 @@
       "coupon": true
     },
     {
-      "id": "flashlight",
-      "name": "Wuben X1 Pro flashlight",
-      "price": "$125.99",
-      "priceValue": 125.99,
-      "band": "over-100",
-      "description": "Flat high-output flashlight, about 12,300 lumens, USB-C rechargeable.",
-      "image": "assets/christmas/flashlight.jpg",
-      "url": "https://a.co/d/03XNw0J5",
-      "listPrice": 139.99,
-      "discountPercent": 10
-    },
-    {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
       "price": "$144.43",
@@ -447,16 +403,6 @@
       "description": "Would turn the golf cart into a mobile power station, or a home power backup in a pinch.",
       "image": "assets/christmas/inverter.jpg?v=2",
       "url": "https://a.co/d/00diPMW9"
-    },
-    {
-      "id": "tires",
-      "name": "Set of golf cart tires",
-      "price": "$189.99",
-      "priceValue": 189.99,
-      "band": "over-100",
-      "description": "Set of four multi-terrain tires, great to have on hand for better winter traction.",
-      "image": "assets/christmas/tires.jpg",
-      "url": "https://www.amazon.com/dp/B0D45JDBJH/"
     },
     {
       "id": "power-station",
