@@ -291,6 +291,19 @@
       "url": "https://a.co/d/9dq2bI3"
     },
     {
+      "id": "govee-floor-lamp",
+      "name": "Govee smart floor lamp",
+      "price": "$49.00",
+      "priceValue": 49.0,
+      "band": "mid",
+      "description": "Smart RGBICW floor lamp with 2700K–6500K white light, 900 lm, music sync, and app, Alexa, or Google control.",
+      "image": "assets/christmas/govee-floor-lamp.jpg",
+      "url": "https://www.walmart.com/ip/Govee-Smart-RGBICW-Floor-Lamp/19322806983",
+      "options": "Color: Black",
+      "listPrice": 99.99,
+      "discountPercent": 51
+    },
+    {
       "id": "laser-level",
       "name": "Laser level",
       "price": "$49.97",
