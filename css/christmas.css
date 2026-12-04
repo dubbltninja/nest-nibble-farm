@@ -362,6 +362,11 @@
   font-weight: 600;
 }
 
+.gift-brands-label {
+  font-weight: 400;
+  color: #565959;
+}
+
 .gift-brands a {
   text-decoration: underline;
   text-decoration-color: var(--red);

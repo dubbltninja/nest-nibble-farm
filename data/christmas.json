@@ -339,17 +339,7 @@
       "discountPercent": 30,
       "description": "Brushless blower kit with a large battery. Amazon Renewed makes it much cheaper at ~$83 if available.",
       "image": "assets/christmas/leaf-blower.jpg",
-      "url": "https://a.co/d/0fe3dCtV",
-      "links": [
-        {
-          "label": "Renewed",
-          "url": "https://a.co/d/0fe3dCtV"
-        },
-        {
-          "label": "New",
-          "url": "https://a.co/d/0iKBwc4P"
-        }
-      ]
+      "url": "https://a.co/d/0fe3dCtV"
     },
     {
       "id": "knife-case",
@@ -403,6 +393,7 @@
       "description": "Ideally 600+ Wh. These occasionally go on big discounts for Black Friday. Would be great to have just in case we lose power to keep the incubators running.",
       "image": "assets/christmas/power-station.jpg",
       "url": "https://a.co/d/0ew6Rlpk",
+      "linksLabel": "examples:",
       "links": [
         {
           "label": "Bluetti",

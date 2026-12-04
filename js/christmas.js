@@ -38,8 +38,14 @@
 
   const renderGift = (gift) => {
     const name = escapeHtml(gift.name);
+    const linksLabel =
+      typeof gift.linksLabel === "string" ? gift.linksLabel.trim() : "";
     const extraLinks = Array.isArray(gift.links)
-      ? `<p class="gift-brands">${gift.links
+      ? `<p class="gift-brands">${
+          linksLabel
+            ? `<span class="gift-brands-label">${escapeHtml(linksLabel)}</span>`
+            : ""
+        }${gift.links
           .map(
             (link) =>
               `<a href="${escapeHtml(link.url)}" target="_blank" rel="noopener">${escapeHtml(link.label)}</a>`
