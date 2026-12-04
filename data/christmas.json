@@ -84,6 +84,19 @@
       "discountPercent": 12
     },
     {
+      "id": "zippo-hand-warmer",
+      "name": "Zippo 6-hour hand warmer",
+      "price": "$13.96",
+      "priceValue": 13.96,
+      "band": "under-40",
+      "description": "Refillable pearl-white hand warmer that gives flameless heat for up to 6 hours.",
+      "image": "assets/christmas/zippo-hand-warmer.jpg",
+      "url": "https://a.co/d/02pH2GCB",
+      "options": "Color: Pearl",
+      "listPrice": 19.95,
+      "discountPercent": 30
+    },
+    {
       "id": "blade-runner",
       "name": "Blade Runner 2049 4K Blu-ray",
       "price": "$14.99",
