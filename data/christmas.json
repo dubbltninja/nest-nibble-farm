@@ -35,6 +35,18 @@
       "discountPercent": 38
     },
     {
+      "id": "micro-sd",
+      "name": "Patriot 64GB microSD card",
+      "price": "$12.49",
+      "priceValue": 12.49,
+      "band": "under-40",
+      "listPrice": 13.99,
+      "discountPercent": 11,
+      "description": "64GB storage card for a farm camera.",
+      "image": "assets/christmas/micro-sd.jpg",
+      "url": "https://a.co/d/0bWTIQ6b"
+    },
+    {
       "id": "screwdriver",
       "name": "iFixit Minnow screwdriver kit",
       "price": "$12.71",
@@ -45,18 +57,6 @@
       "url": "https://a.co/d/08bqzeGU",
       "listPrice": 14.95,
       "discountPercent": 15
-    },
-    {
-      "id": "micro-sd",
-      "name": "Patriot 64GB microSD card",
-      "price": "$12.99",
-      "priceValue": 12.99,
-      "band": "under-40",
-      "listPrice": 13.99,
-      "discountPercent": 7,
-      "description": "64GB storage card for a farm camera.",
-      "image": "assets/christmas/micro-sd.jpg",
-      "url": "https://a.co/d/0bWTIQ6b"
     },
     {
       "id": "fastener-pouch",
@@ -164,22 +164,12 @@
     {
       "id": "fiskars-axe",
       "name": "Fiskars X14 hatchet",
-      "price": "$29.24",
-      "priceValue": 29.24,
+      "price": "$29.25",
+      "priceValue": 29.25,
       "band": "under-40",
       "description": "14\" camping hatchet I've been wanting for a while.",
       "image": "assets/christmas/fiskars-axe.jpg",
       "url": "https://www.amazon.com/dp/B0FSJWZ8TC"
-    },
-    {
-      "id": "dosing-funnel",
-      "name": "Steel coffee dosing funnel",
-      "price": "$29.99",
-      "priceValue": 29.99,
-      "band": "under-40",
-      "description": "I've had my eye on this premium funnel for a while, which is much nicer than the plastic one I use.",
-      "image": "assets/christmas/dosing-funnel.jpg",
-      "url": "https://www.amazon.com/dp/B08WLN3JXY/"
     },
     {
       "id": "bath-mat",
@@ -240,9 +230,9 @@
     {
       "id": "coffee-canister",
       "name": "Coffee storage container",
-      "price": "$39.00",
-      "priceValue": 39.0,
-      "band": "under-40",
+      "price": "$44.00",
+      "priceValue": 44.0,
+      "band": "mid",
       "description": "Glass canister that evacuates excess oxygen to keep coffee beans fresh.",
       "image": "assets/christmas/coffee-canister.jpg",
       "url": "https://a.co/d/09rlJBXU"
@@ -377,8 +367,8 @@
     {
       "id": "inverter",
       "name": "36V 1800W golf cart inverter",
-      "price": "$180.09",
-      "priceValue": 180.09,
+      "price": "$180.11",
+      "priceValue": 180.11,
       "band": "over-100",
       "description": "Would turn the golf cart into a mobile power station, or a home power backup in a pinch.",
       "image": "assets/christmas/inverter.jpg?v=2",
