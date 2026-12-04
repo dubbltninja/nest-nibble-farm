@@ -248,16 +248,6 @@
       "url": "https://a.co/d/09rlJBXU"
     },
     {
-      "id": "power-bank",
-      "name": "Wireless power bank",
-      "price": "$39.99",
-      "priceValue": 39.99,
-      "band": "under-40",
-      "description": "Magnetic 10,000 mAh charger for phone and watch.",
-      "image": "assets/christmas/power-bank.jpg",
-      "url": "https://a.co/d/0cyE2lfe"
-    },
-    {
       "id": "govee-floor-lamp",
       "name": "Govee smart floor lamp",
       "price": "$49.00",
