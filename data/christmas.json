@@ -61,15 +61,15 @@
     {
       "id": "fastener-pouch",
       "name": "Power Pro fastener pouch",
-      "price": "$13.09",
-      "priceValue": 13.09,
+      "price": "$13.14",
+      "priceValue": 13.14,
       "band": "under-40",
       "description": "Spring-loaded clip-on pouch for screws, nails, and small fasteners.",
       "image": "assets/christmas/fastener-pouch.jpg",
       "url": "https://a.co/d/0c935hyr",
       "options": "Size: Small",
       "listPrice": 14.97,
-      "discountPercent": 13
+      "discountPercent": 12
     },
     {
       "id": "blade-runner",
@@ -264,7 +264,9 @@
       "band": "mid",
       "description": "Compact motion-awake red dot for my .22.",
       "image": "assets/christmas/red-dot.jpg",
-      "url": "https://a.co/d/0a5807ts"
+      "url": "https://a.co/d/0a5807ts",
+      "listPrice": 59.99,
+      "discountPercent": 12
     },
     {
       "id": "glove-box",
@@ -339,14 +341,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$159.99",
-      "priceValue": 159.99,
+      "price": "$140.00",
+      "priceValue": 140.0,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 5
+      "discountPercent": 17
     },
     {
       "id": "headphones",
