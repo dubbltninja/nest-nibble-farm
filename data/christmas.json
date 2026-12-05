@@ -61,27 +61,25 @@
     {
       "id": "fastener-pouch",
       "name": "Power Pro fastener pouch",
-      "price": "$13.18",
-      "priceValue": 13.18,
+      "price": "$13.09",
+      "priceValue": 13.09,
       "band": "under-40",
       "description": "Spring-loaded clip-on pouch for screws, nails, and small fasteners.",
       "image": "assets/christmas/fastener-pouch.jpg",
       "url": "https://a.co/d/0c935hyr",
       "options": "Size: Small",
       "listPrice": 14.97,
-      "discountPercent": 12
+      "discountPercent": 13
     },
     {
       "id": "blade-runner",
       "name": "Blade Runner 2049 4K Blu-ray",
-      "price": "$14.99",
-      "priceValue": 14.99,
+      "price": "$16.88",
+      "priceValue": 16.88,
       "band": "under-40",
       "description": "4K disc of one of my favorite sci-fi movies to add to the shelf.",
       "image": "assets/christmas/blade-runner.jpg",
-      "url": "https://www.amazon.com/dp/B075DQGW92/",
-      "listPrice": 17.53,
-      "discountPercent": 14
+      "url": "https://www.amazon.com/dp/B075DQGW92/"
     },
     {
       "id": "hose-valves",
@@ -162,8 +160,8 @@
     {
       "id": "fiskars-axe",
       "name": "Fiskars X14 hatchet",
-      "price": "$29.25",
-      "priceValue": 29.25,
+      "price": "$29.17",
+      "priceValue": 29.17,
       "band": "under-40",
       "description": "14\" camping hatchet I've been wanting for a while.",
       "image": "assets/christmas/fiskars-axe.jpg",
@@ -263,8 +261,6 @@
       "name": "Mini red dot sight",
       "price": "$52.99",
       "priceValue": 52.99,
-      "listPrice": 59.99,
-      "discountPercent": 12,
       "band": "mid",
       "description": "Compact motion-awake red dot for my .22.",
       "image": "assets/christmas/red-dot.jpg",
@@ -323,8 +319,8 @@
       "price": "$82.95",
       "priceValue": 82.95,
       "band": "mid",
-      "listPrice": 119.0,
-      "discountPercent": 30,
+      "listPrice": 159.0,
+      "discountPercent": 48,
       "description": "Brushless blower kit with a large battery. Amazon Renewed makes it much cheaper at ~$83 if available.",
       "image": "assets/christmas/leaf-blower.jpg",
       "url": "https://a.co/d/0fe3dCtV"
@@ -365,8 +361,8 @@
     {
       "id": "inverter",
       "name": "36V 1800W golf cart inverter",
-      "price": "$180.11",
-      "priceValue": 180.11,
+      "price": "$180.24",
+      "priceValue": 180.24,
       "band": "over-100",
       "description": "Would turn the golf cart into a mobile power station, or a home power backup in a pinch.",
       "image": "assets/christmas/inverter.jpg?v=2",
