@@ -166,18 +166,6 @@
       "url": "https://www.amazon.com/dp/B0FSJWZ8TC"
     },
     {
-      "id": "bath-mat",
-      "name": "Stone bath mat",
-      "price": "$29.99",
-      "priceValue": 29.99,
-      "band": "under-40",
-      "description": "Quick-drying stone bath mat to put under the dog water bowl. I'm happy with whatever color/design is cheapest.",
-      "image": "assets/christmas/bath-mat.jpg",
-      "url": "https://a.co/d/0fiyYlx6",
-      "listPrice": 49.99,
-      "discountPercent": 40
-    },
-    {
       "id": "utility-knife",
       "name": "WORKPRO titanium utility knife",
       "price": "$31.99",
@@ -232,19 +220,6 @@
       "url": "https://a.co/d/09rlJBXU"
     },
     {
-      "id": "govee-floor-lamp",
-      "name": "Govee smart floor lamp",
-      "price": "$49.00",
-      "priceValue": 49.0,
-      "band": "mid",
-      "description": "Smart RGBICW floor lamp with 2700K–6500K white light, 900 lm, music sync, and app, Alexa, or Google control.",
-      "image": "assets/christmas/govee-floor-lamp.jpg",
-      "url": "https://www.walmart.com/ip/Govee-Smart-RGBICW-Floor-Lamp/19322806983",
-      "options": "Color: Black",
-      "listPrice": 99.99,
-      "discountPercent": 51
-    },
-    {
       "id": "laser-level",
       "name": "Laser level",
       "price": "$49.97",
@@ -255,16 +230,26 @@
       "url": "https://a.co/d/042W5ovt"
     },
     {
+      "id": "bath-mat",
+      "name": "Stone bath mat",
+      "price": "$49.99",
+      "priceValue": 49.99,
+      "band": "mid",
+      "description": "Quick-drying stone bath mat to put under the dog water bowl. I'm happy with whatever color/design is cheapest.",
+      "image": "assets/christmas/bath-mat.jpg",
+      "url": "https://a.co/d/0fiyYlx6"
+    },
+    {
       "id": "red-dot",
       "name": "Mini red dot sight",
-      "price": "$52.99",
-      "priceValue": 52.99,
+      "price": "$53.99",
+      "priceValue": 53.99,
       "band": "mid",
       "description": "Compact motion-awake red dot for my .22.",
       "image": "assets/christmas/red-dot.jpg",
       "url": "https://a.co/d/0a5807ts",
       "listPrice": 59.99,
-      "discountPercent": 12
+      "discountPercent": 10
     },
     {
       "id": "glove-box",
@@ -300,6 +285,19 @@
       "url": "https://a.co/d/fFRGPAW",
       "listPrice": 69.99,
       "discountPercent": 7
+    },
+    {
+      "id": "govee-floor-lamp",
+      "name": "Govee smart floor lamp",
+      "price": "$65.00",
+      "priceValue": 65.0,
+      "band": "mid",
+      "description": "Smart RGBICW floor lamp with 2700K–6500K white light, 900 lm, music sync, and app, Alexa, or Google control.",
+      "image": "assets/christmas/govee-floor-lamp.jpg",
+      "url": "https://www.walmart.com/ip/Govee-Smart-RGBICW-Floor-Lamp/19322806983",
+      "options": "Color: Black",
+      "listPrice": 99.99,
+      "discountPercent": 35
     },
     {
       "id": "oscillating-tool",
