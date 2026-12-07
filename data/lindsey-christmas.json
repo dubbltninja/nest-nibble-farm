@@ -152,6 +152,8 @@
       "name": "Bathroom storage cabinet",
       "price": "$93.49",
       "priceValue": 93.49,
+      "listPrice": 109.99,
+      "discountPercent": 15,
       "band": "mid",
       "description": "Tall storage cabinet with barn doors and a drawer.",
       "image": "assets/lindsey/bathroom-cabinet.jpg",

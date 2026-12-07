@@ -337,14 +337,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$140.00",
-      "priceValue": 140.0,
+      "price": "$153.50",
+      "priceValue": 153.5,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 17
+      "discountPercent": 9
     },
     {
       "id": "headphones",
