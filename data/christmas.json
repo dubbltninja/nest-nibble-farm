@@ -11,6 +11,18 @@
       "url": "https://a.co/d/05O0SYCg"
     },
     {
+      "id": "micro-sd",
+      "name": "Patriot 64GB microSD card",
+      "price": "$12.29",
+      "priceValue": 12.29,
+      "band": "under-40",
+      "listPrice": 13.99,
+      "discountPercent": 12,
+      "description": "64GB storage card for a farm camera.",
+      "image": "assets/christmas/micro-sd.jpg",
+      "url": "https://a.co/d/0bWTIQ6b"
+    },
+    {
       "id": "outlet-cover",
       "name": "Outdoor outlet cover",
       "price": "$12.42",
@@ -33,18 +45,6 @@
       "discountPercent": 38
     },
     {
-      "id": "micro-sd",
-      "name": "Patriot 64GB microSD card",
-      "price": "$12.49",
-      "priceValue": 12.49,
-      "band": "under-40",
-      "listPrice": 13.99,
-      "discountPercent": 11,
-      "description": "64GB storage card for a farm camera.",
-      "image": "assets/christmas/micro-sd.jpg",
-      "url": "https://a.co/d/0bWTIQ6b"
-    },
-    {
       "id": "screwdriver",
       "name": "iFixit Minnow screwdriver kit",
       "price": "$12.71",
@@ -59,15 +59,15 @@
     {
       "id": "fastener-pouch",
       "name": "Power Pro fastener pouch",
-      "price": "$13.14",
-      "priceValue": 13.14,
+      "price": "$12.94",
+      "priceValue": 12.94,
       "band": "under-40",
       "description": "Spring-loaded clip-on pouch for screws, nails, and small fasteners.",
       "image": "assets/christmas/fastener-pouch.jpg",
       "url": "https://a.co/d/0c935hyr",
       "options": "Size: Small",
       "listPrice": 14.97,
-      "discountPercent": 12
+      "discountPercent": 14
     },
     {
       "id": "blade-runner",
@@ -158,8 +158,8 @@
     {
       "id": "fiskars-axe",
       "name": "Fiskars X14 hatchet",
-      "price": "$29.01",
-      "priceValue": 29.01,
+      "price": "$28.93",
+      "priceValue": 28.93,
       "band": "under-40",
       "description": "14\" camping hatchet I've been wanting for a while.",
       "image": "assets/christmas/fiskars-axe.jpg",
@@ -176,6 +176,18 @@
       "url": "https://a.co/d/06A5NLav",
       "listPrice": 34.99,
       "discountPercent": 9
+    },
+    {
+      "id": "laser-level",
+      "name": "Laser level",
+      "price": "$34.99",
+      "priceValue": 34.99,
+      "band": "under-40",
+      "description": "Pocket green laser for hanging pictures and home DIY.",
+      "image": "assets/christmas/laser-level.jpg",
+      "url": "https://a.co/d/042W5ovt",
+      "listPrice": 49.97,
+      "discountPercent": 30
     },
     {
       "id": "hose-connect",
@@ -220,16 +232,6 @@
       "url": "https://a.co/d/09rlJBXU"
     },
     {
-      "id": "laser-level",
-      "name": "Laser level",
-      "price": "$49.97",
-      "priceValue": 49.97,
-      "band": "mid",
-      "description": "Pocket green laser for hanging pictures and home DIY.",
-      "image": "assets/christmas/laser-level.jpg",
-      "url": "https://a.co/d/042W5ovt"
-    },
-    {
       "id": "bath-mat",
       "name": "Stone bath mat",
       "price": "$49.99",
@@ -250,6 +252,32 @@
       "url": "https://a.co/d/0a5807ts",
       "listPrice": 59.99,
       "discountPercent": 10
+    },
+    {
+      "id": "govee-floor-lamp",
+      "name": "Govee smart floor lamp",
+      "price": "$59.99",
+      "priceValue": 59.99,
+      "band": "mid",
+      "description": "Smart RGBICW floor lamp with 2700K–6500K white light, 900 lm, music sync, and app, Alexa, or Google control.",
+      "image": "assets/christmas/govee-floor-lamp.jpg",
+      "url": "https://www.walmart.com/ip/Govee-Smart-RGBICW-Floor-Lamp/19322806983",
+      "options": "Color: Black",
+      "listPrice": 99.99,
+      "discountPercent": 40
+    },
+    {
+      "id": "floor-lamp",
+      "name": "Floor lamp (natural wood)",
+      "price": "$61.74",
+      "priceValue": 61.74,
+      "band": "mid",
+      "description": "Modern wood shelf lamp that matches our other one to light up the other side of our living room.",
+      "image": "assets/christmas/floor-lamp.jpg",
+      "url": "https://a.co/d/fFRGPAW",
+      "listPrice": 69.99,
+      "discountPercent": 12,
+      "coupon": true
     },
     {
       "id": "glove-box",
@@ -273,31 +301,6 @@
       "image": "assets/christmas/kizer-knife.jpg",
       "url": "https://a.co/d/0a0nZCce",
       "options": "Color: Brown"
-    },
-    {
-      "id": "floor-lamp",
-      "name": "Floor lamp (natural wood)",
-      "price": "$64.99",
-      "priceValue": 64.99,
-      "band": "mid",
-      "description": "Modern wood shelf lamp that matches our other one to light up the other side of our living room.",
-      "image": "assets/christmas/floor-lamp.jpg",
-      "url": "https://a.co/d/fFRGPAW",
-      "listPrice": 69.99,
-      "discountPercent": 7
-    },
-    {
-      "id": "govee-floor-lamp",
-      "name": "Govee smart floor lamp",
-      "price": "$65.00",
-      "priceValue": 65.0,
-      "band": "mid",
-      "description": "Smart RGBICW floor lamp with 2700K–6500K white light, 900 lm, music sync, and app, Alexa, or Google control.",
-      "image": "assets/christmas/govee-floor-lamp.jpg",
-      "url": "https://www.walmart.com/ip/Govee-Smart-RGBICW-Floor-Lamp/19322806983",
-      "options": "Color: Black",
-      "listPrice": 99.99,
-      "discountPercent": 35
     },
     {
       "id": "oscillating-tool",
@@ -337,14 +340,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$153.50",
-      "priceValue": 153.5,
+      "price": "$151.05",
+      "priceValue": 151.05,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 9
+      "discountPercent": 11
     },
     {
       "id": "headphones",
