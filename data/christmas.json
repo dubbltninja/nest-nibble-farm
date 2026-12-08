@@ -16,8 +16,8 @@
       "price": "$12.29",
       "priceValue": 12.29,
       "band": "under-40",
-      "listPrice": 13.99,
-      "discountPercent": 12,
+      "listPrice": 13.79,
+      "discountPercent": 11,
       "description": "64GB storage card for a farm camera.",
       "image": "assets/christmas/micro-sd.jpg",
       "url": "https://a.co/d/0bWTIQ6b"
@@ -98,7 +98,7 @@
       "description": "Rubber-coated heavy-duty hooks to help keep my tools organized.",
       "image": "assets/christmas/garage-hooks.jpg",
       "url": "https://a.co/d/00RrbzHz",
-      "listPrice": 19.89,
+      "listPrice": 19.98,
       "discountPercent": 5
     },
     {
@@ -254,19 +254,6 @@
       "discountPercent": 10
     },
     {
-      "id": "govee-floor-lamp",
-      "name": "Govee smart floor lamp",
-      "price": "$59.99",
-      "priceValue": 59.99,
-      "band": "mid",
-      "description": "Smart RGBICW floor lamp with 2700K–6500K white light, 900 lm, music sync, and app, Alexa, or Google control.",
-      "image": "assets/christmas/govee-floor-lamp.jpg",
-      "url": "https://www.walmart.com/ip/Govee-Smart-RGBICW-Floor-Lamp/19322806983",
-      "options": "Color: Black",
-      "listPrice": 99.99,
-      "discountPercent": 40
-    },
-    {
       "id": "floor-lamp",
       "name": "Floor lamp (natural wood)",
       "price": "$61.74",
@@ -301,6 +288,19 @@
       "image": "assets/christmas/kizer-knife.jpg",
       "url": "https://a.co/d/0a0nZCce",
       "options": "Color: Brown"
+    },
+    {
+      "id": "govee-floor-lamp",
+      "name": "Govee smart floor lamp",
+      "price": "$65.00",
+      "priceValue": 65.0,
+      "band": "mid",
+      "description": "Smart RGBICW floor lamp with 2700K–6500K white light, 900 lm, music sync, and app, Alexa, or Google control.",
+      "image": "assets/christmas/govee-floor-lamp.jpg",
+      "url": "https://www.walmart.com/ip/Govee-Smart-RGBICW-Floor-Lamp/19322806983",
+      "options": "Color: Black",
+      "listPrice": 99.99,
+      "discountPercent": 35
     },
     {
       "id": "oscillating-tool",
@@ -340,14 +340,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$151.05",
-      "priceValue": 151.05,
+      "price": "$151.41",
+      "priceValue": 151.41,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 11
+      "discountPercent": 10
     },
     {
       "id": "headphones",
