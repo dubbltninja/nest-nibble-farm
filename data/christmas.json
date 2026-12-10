@@ -303,6 +303,17 @@
       "discountPercent": 35
     },
     {
+      "id": "knife-case",
+      "name": "Knife display case (walnut, 17-slot)",
+      "price": "$71.73",
+      "priceValue": 71.73,
+      "band": "mid",
+      "description": "Walnut storage box to display my pocket knife collection.",
+      "image": "assets/christmas/knife-case.jpg",
+      "url": "https://a.co/d/0itBJRjD",
+      "coupon": true
+    },
+    {
       "id": "oscillating-tool",
       "name": "Craftsman oscillating multi-tool kit",
       "price": "$79.00",
@@ -313,17 +324,6 @@
       "description": "Oscillating tool kit with battery and charger for more construction projects.",
       "image": "assets/christmas/oscillating-tool.jpg",
       "url": "https://www.amazon.com/dp/B092RM6HJF/"
-    },
-    {
-      "id": "knife-case",
-      "name": "Knife display case (walnut, 17-slot)",
-      "price": "$80.69",
-      "priceValue": 80.69,
-      "band": "mid",
-      "description": "Walnut storage box to display my pocket knife collection.",
-      "image": "assets/christmas/knife-case.jpg",
-      "url": "https://a.co/d/0itBJRjD",
-      "coupon": true
     },
     {
       "id": "leaf-blower",
