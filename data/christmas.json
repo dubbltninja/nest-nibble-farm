@@ -92,14 +92,14 @@
     {
       "id": "garage-hooks",
       "name": "Garage hooks (18-pack)",
-      "price": "$18.99",
-      "priceValue": 18.99,
+      "price": "$17.99",
+      "priceValue": 17.99,
       "band": "under-40",
       "description": "Rubber-coated heavy-duty hooks to help keep my tools organized.",
       "image": "assets/christmas/garage-hooks.jpg",
       "url": "https://a.co/d/00RrbzHz",
-      "listPrice": 19.98,
-      "discountPercent": 5
+      "listPrice": 19.89,
+      "discountPercent": 10
     },
     {
       "id": "zippo-hand-warmer",
@@ -158,8 +158,8 @@
     {
       "id": "fiskars-axe",
       "name": "Fiskars X14 hatchet",
-      "price": "$29.01",
-      "priceValue": 29.01,
+      "price": "$28.88",
+      "priceValue": 28.88,
       "band": "under-40",
       "description": "14\" camping hatchet I've been wanting for a while.",
       "image": "assets/christmas/fiskars-axe.jpg",
@@ -244,14 +244,14 @@
     {
       "id": "red-dot",
       "name": "Mini red dot sight",
-      "price": "$53.99",
-      "priceValue": 53.99,
+      "price": "$54.99",
+      "priceValue": 54.99,
       "band": "mid",
       "description": "Compact motion-awake red dot for my .22.",
       "image": "assets/christmas/red-dot.jpg",
       "url": "https://a.co/d/0a5807ts",
       "listPrice": 59.99,
-      "discountPercent": 10
+      "discountPercent": 8
     },
     {
       "id": "floor-lamp",
