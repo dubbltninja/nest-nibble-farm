@@ -59,8 +59,8 @@
     {
       "id": "fastener-pouch",
       "name": "Power Pro fastener pouch",
-      "price": "$13.01",
-      "priceValue": 13.01,
+      "price": "$13.08",
+      "priceValue": 13.08,
       "band": "under-40",
       "description": "Spring-loaded clip-on pouch for screws, nails, and small fasteners.",
       "image": "assets/christmas/fastener-pouch.jpg",
@@ -192,8 +192,8 @@
     {
       "id": "hose-connect",
       "name": "Brass hose quick connects",
-      "price": "$34.99",
-      "priceValue": 34.99,
+      "price": "$35.99",
+      "priceValue": 35.99,
       "band": "under-40",
       "description": "Full-flow 3/4-inch brass quick connect set: 3 male + 1 female.",
       "image": "assets/christmas/hose-connect-3m1f.jpg",
