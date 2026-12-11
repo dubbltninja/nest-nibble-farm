@@ -326,18 +326,6 @@
       "url": "https://www.amazon.com/dp/B092RM6HJF/"
     },
     {
-      "id": "leaf-blower",
-      "name": "Craftsman cordless leaf blower (renewed)",
-      "price": "$82.95",
-      "priceValue": 82.95,
-      "band": "mid",
-      "listPrice": 159.0,
-      "discountPercent": 48,
-      "description": "Brushless blower kit with a large battery. Amazon Renewed makes it much cheaper at ~$83 if available.",
-      "image": "assets/christmas/leaf-blower.jpg",
-      "url": "https://a.co/d/0fe3dCtV"
-    },
-    {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
       "price": "$144.43",
