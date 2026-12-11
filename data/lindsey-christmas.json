@@ -148,6 +148,18 @@
       "url": "https://www.sullivansupply.com/product/fluffy-cows-melatonin-supplement-32oz-bottle/"
     },
     {
+      "id": "willa-booties",
+      "name": "Willa insulated waterproof booties",
+      "price": "$90.00",
+      "priceValue": 90.0,
+      "band": "mid",
+      "description": "Women's Hunter booties with a warm lining, in taupe.",
+      "options": "Taupe, size 11",
+      "image": "assets/lindsey/willa-booties.jpg",
+      "url": "https://www.vonmaur.com/Product.aspx?ID=2216928&color=1703093",
+      "pick": true
+    },
+    {
       "id": "bathroom-cabinet",
       "name": "Bathroom storage cabinet",
       "price": "$93.49",
@@ -160,18 +172,6 @@
       "url": "https://a.co/d/0iAtMemW"
     },
     {
-      "id": "willa-booties",
-      "name": "Willa insulated waterproof booties",
-      "price": "$99.00",
-      "priceValue": 99.0,
-      "band": "mid",
-      "description": "Women's Hunter booties with a warm lining, in taupe.",
-      "options": "Taupe, size 11",
-      "image": "assets/lindsey/willa-booties.jpg",
-      "url": "https://hunterboots.com/products/womens-willa-insulated-waterproof-booties-in-taupe-w-willa-tau01?variant=51129436930340",
-      "pick": true
-    },
-    {
       "id": "carhartt-jacket",
       "name": "Carhartt jacket",
       "price": "$139.99",
@@ -180,7 +180,7 @@
       "description": "Women's Washed Duck Sierra jacket.",
       "options": "Green, size Large",
       "image": "assets/lindsey/carhartt-jacket.jpg",
-      "url": "https://www.amazon.com/dp/B093N1LH8W?th=1&psc=1",
+      "url": "https://cranes-country-store.com/products/carhartt-womens-loose-fit-washed-duck-sherpa-lined-jacket-104292?variant=50891255283987",
       "pick": true
     }
   ]
