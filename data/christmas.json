@@ -59,15 +59,15 @@
     {
       "id": "fastener-pouch",
       "name": "Power Pro fastener pouch",
-      "price": "$12.92",
-      "priceValue": 12.92,
+      "price": "$13.01",
+      "priceValue": 13.01,
       "band": "under-40",
       "description": "Spring-loaded clip-on pouch for screws, nails, and small fasteners.",
       "image": "assets/christmas/fastener-pouch.jpg",
       "url": "https://a.co/d/0c935hyr",
       "options": "Size: Small",
       "listPrice": 14.97,
-      "discountPercent": 14
+      "discountPercent": 13
     },
     {
       "id": "blade-runner",
@@ -244,14 +244,14 @@
     {
       "id": "red-dot",
       "name": "Mini red dot sight",
-      "price": "$54.99",
-      "priceValue": 54.99,
+      "price": "$55.99",
+      "priceValue": 55.99,
       "band": "mid",
       "description": "Compact motion-awake red dot for my .22.",
       "image": "assets/christmas/red-dot.jpg",
       "url": "https://a.co/d/0a5807ts",
       "listPrice": 59.99,
-      "discountPercent": 8
+      "discountPercent": 7
     },
     {
       "id": "floor-lamp",
@@ -305,13 +305,14 @@
     {
       "id": "knife-case",
       "name": "Knife display case (walnut, 17-slot)",
-      "price": "$71.73",
-      "priceValue": 71.73,
+      "price": "$69.93",
+      "priceValue": 69.93,
       "band": "mid",
+      "listPrice": 89.66,
+      "discountPercent": 22,
       "description": "Walnut storage box to display my pocket knife collection.",
       "image": "assets/christmas/knife-case.jpg",
-      "url": "https://a.co/d/0itBJRjD",
-      "coupon": true
+      "url": "https://a.co/d/0itBJRjD"
     },
     {
       "id": "oscillating-tool",
