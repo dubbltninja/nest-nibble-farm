@@ -123,6 +123,16 @@
       "url": "https://www.amazon.com/dp/B09Y896LW1/"
     },
     {
+      "id": "sanding-discs",
+      "name": "WORKPRO 5-inch sanding discs (150-pack)",
+      "price": "$19.99",
+      "priceValue": 19.99,
+      "band": "under-40",
+      "description": "150-pack of 5-inch, 8-hole hook-and-loop sanding discs in 10 grits (60–600) for random orbital sanders.",
+      "image": "assets/christmas/sanding-discs.jpg",
+      "url": "https://www.amazon.com/dp/B07HHY6MKY?th=1"
+    },
+    {
       "id": "tweezers",
       "name": "CIVIVI Tac-N-Tweeze tweezers",
       "price": "$23.40",
