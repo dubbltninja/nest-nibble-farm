@@ -305,6 +305,18 @@
       "url": "https://www.amazon.com/dp/B092RM6HJF/"
     },
     {
+      "id": "craftsman-vac",
+      "name": "Craftsman V20 cordless wet/dry vac (2-gallon)",
+      "price": "$95.00",
+      "priceValue": 95.0,
+      "listPrice": 139.0,
+      "discountPercent": 32,
+      "band": "mid",
+      "description": "2-gallon cordless wet/dry shop vac with 7-foot hose and on-board accessory storage (V20 bare tool, battery sold separately).",
+      "image": "assets/christmas/craftsman-vac.jpg",
+      "url": "https://www.amazon.com/dp/B07MHZJVM4"
+    },
+    {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
       "price": "$144.43",
