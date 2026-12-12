@@ -92,14 +92,14 @@
     {
       "id": "garage-hooks",
       "name": "Garage hooks (18-pack)",
-      "price": "$17.99",
-      "priceValue": 17.99,
+      "price": "$18.99",
+      "priceValue": 18.99,
       "band": "under-40",
       "description": "Rubber-coated heavy-duty hooks to help keep my tools organized.",
       "image": "assets/christmas/garage-hooks.jpg",
       "url": "https://a.co/d/00RrbzHz",
       "listPrice": 19.89,
-      "discountPercent": 10
+      "discountPercent": 5
     },
     {
       "id": "zippo-hand-warmer",
@@ -166,6 +166,18 @@
       "url": "https://www.amazon.com/dp/B0FSJWZ8TC"
     },
     {
+      "id": "bath-mat",
+      "name": "Stone bath mat",
+      "price": "$29.98",
+      "priceValue": 29.98,
+      "band": "under-40",
+      "description": "Quick-drying stone bath mat to put under the dog water bowl. I'm happy with whatever color/design is cheapest.",
+      "image": "assets/christmas/bath-mat.jpg",
+      "url": "https://a.co/d/0fiyYlx6",
+      "listPrice": 49.99,
+      "discountPercent": 40
+    },
+    {
       "id": "utility-knife",
       "name": "WORKPRO titanium utility knife",
       "price": "$31.99",
@@ -192,8 +204,8 @@
     {
       "id": "hose-connect",
       "name": "Brass hose quick connects",
-      "price": "$35.99",
-      "priceValue": 35.99,
+      "price": "$34.99",
+      "priceValue": 34.99,
       "band": "under-40",
       "description": "Full-flow 3/4-inch brass quick connect set: 3 male + 1 female.",
       "image": "assets/christmas/hose-connect-3m1f.jpg",
@@ -230,16 +242,6 @@
       "description": "Glass canister that evacuates excess oxygen to keep coffee beans fresh.",
       "image": "assets/christmas/coffee-canister.jpg",
       "url": "https://a.co/d/09rlJBXU"
-    },
-    {
-      "id": "bath-mat",
-      "name": "Stone bath mat",
-      "price": "$49.99",
-      "priceValue": 49.99,
-      "band": "mid",
-      "description": "Quick-drying stone bath mat to put under the dog water bowl. I'm happy with whatever color/design is cheapest.",
-      "image": "assets/christmas/bath-mat.jpg",
-      "url": "https://a.co/d/0fiyYlx6"
     },
     {
       "id": "red-dot",
