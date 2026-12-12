@@ -135,17 +135,6 @@
       "url": "https://a.co/d/07oHE90l"
     },
     {
-      "id": "kizer-buddy",
-      "name": "Kizer Buddy fixed blade",
-      "price": "$26.49",
-      "priceValue": 26.49,
-      "band": "under-40",
-      "description": "3-inch AEB-L fixed blade with a white acrylic handle and Kydex sheath.",
-      "image": "assets/christmas/kizer-buddy.jpg",
-      "url": "https://a.co/d/00B63you",
-      "options": "Color: White"
-    },
-    {
       "id": "build-plate",
       "name": "Super tack build plate for 3D printing",
       "price": "$26.99",
@@ -277,19 +266,6 @@
       "description": "Would help keep things from falling out all the time when performing evasive maneuvers.",
       "image": "assets/christmas/glove-box.jpg",
       "url": "https://www.amazon.com/dp/B079TXKC11/"
-    },
-    {
-      "id": "kizer-knife",
-      "name": "Kizer Outposter folding knife",
-      "price": "$63.00",
-      "priceValue": 63.0,
-      "band": "mid",
-      "listPrice": 69.96,
-      "discountPercent": 10,
-      "description": "The design of this high quality EDC pocket knife really speaks to me.",
-      "image": "assets/christmas/kizer-knife.jpg",
-      "url": "https://a.co/d/0a0nZCce",
-      "options": "Color: Brown"
     },
     {
       "id": "govee-floor-lamp",
