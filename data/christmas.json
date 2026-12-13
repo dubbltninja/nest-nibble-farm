@@ -59,8 +59,8 @@
     {
       "id": "fastener-pouch",
       "name": "Power Pro fastener pouch",
-      "price": "$13.08",
-      "priceValue": 13.08,
+      "price": "$13.07",
+      "priceValue": 13.07,
       "band": "under-40",
       "description": "Spring-loaded clip-on pouch for screws, nails, and small fasteners.",
       "image": "assets/christmas/fastener-pouch.jpg",
@@ -98,7 +98,7 @@
       "description": "Rubber-coated heavy-duty hooks to help keep my tools organized.",
       "image": "assets/christmas/garage-hooks.jpg",
       "url": "https://a.co/d/00RrbzHz",
-      "listPrice": 19.89,
+      "listPrice": 19.98,
       "discountPercent": 5
     },
     {
