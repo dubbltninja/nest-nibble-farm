@@ -33,18 +33,6 @@
       "url": "https://www.amazon.com/dp/B08GKXJX7Z/"
     },
     {
-      "id": "dungeon-crawler-carl",
-      "name": "Dungeon Crawler Carl (paperback)",
-      "price": "$12.48",
-      "priceValue": 12.48,
-      "band": "under-40",
-      "description": "Carl and his cat have to survive an 18-level dungeon of monsters and traps, all broadcast as a galactic game show.",
-      "image": "assets/christmas/dungeon-crawler-carl.jpg",
-      "url": "https://www.amazon.com/dp/0593820258",
-      "listPrice": 20.0,
-      "discountPercent": 38
-    },
-    {
       "id": "screwdriver",
       "name": "iFixit Minnow screwdriver kit",
       "price": "$12.71",
@@ -68,16 +56,6 @@
       "options": "Size: Small",
       "listPrice": 14.97,
       "discountPercent": 13
-    },
-    {
-      "id": "blade-runner",
-      "name": "Blade Runner 2049 4K Blu-ray",
-      "price": "$16.88",
-      "priceValue": 16.88,
-      "band": "under-40",
-      "description": "4K disc of one of my favorite sci-fi movies to add to the shelf.",
-      "image": "assets/christmas/blade-runner.jpg",
-      "url": "https://www.amazon.com/dp/B075DQGW92/"
     },
     {
       "id": "hose-valves",
@@ -111,16 +89,6 @@
       "image": "assets/christmas/zippo-hand-warmer.jpg",
       "url": "https://www.walmart.com/ip/Zippo-Hand-Warmer-6-Hour-Chrome/47930736",
       "options": "Color: Chrome"
-    },
-    {
-      "id": "top-gun",
-      "name": "Top Gun: Maverick 4K Blu-ray",
-      "price": "$19.95",
-      "priceValue": 19.95,
-      "band": "under-40",
-      "description": "4K disc of Maverick, another one of my favorites.",
-      "image": "assets/christmas/top-gun.jpg",
-      "url": "https://www.amazon.com/dp/B09Y896LW1/"
     },
     {
       "id": "sanding-discs",
