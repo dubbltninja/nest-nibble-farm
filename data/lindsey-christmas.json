@@ -148,18 +148,6 @@
       "url": "https://www.sullivansupply.com/product/fluffy-cows-melatonin-supplement-32oz-bottle/"
     },
     {
-      "id": "willa-booties",
-      "name": "Willa insulated waterproof booties",
-      "price": "$90.00",
-      "priceValue": 90.0,
-      "band": "mid",
-      "description": "Women's Hunter booties with a warm lining, in taupe.",
-      "options": "Taupe, size 11",
-      "image": "assets/lindsey/willa-booties.jpg",
-      "url": "https://www.vonmaur.com/Product.aspx?ID=2216928&color=1703093",
-      "pick": true
-    },
-    {
       "id": "bathroom-cabinet",
       "name": "Bathroom storage cabinet",
       "price": "$93.49",
@@ -170,6 +158,18 @@
       "description": "Tall storage cabinet with barn doors and a drawer.",
       "image": "assets/lindsey/bathroom-cabinet.jpg",
       "url": "https://a.co/d/0iAtMemW"
+    },
+    {
+      "id": "willa-booties",
+      "name": "Willa insulated waterproof booties",
+      "price": "$99.99",
+      "priceValue": 99.99,
+      "band": "mid",
+      "description": "Women's Hunter booties with a warm lining, in taupe.",
+      "options": "Taupe, size 11",
+      "image": "assets/lindsey/willa-booties.jpg",
+      "url": "https://bluecitynyc.com/products/hunter-boot-hw-willa-1?variant=42573167657023",
+      "pick": true
     },
     {
       "id": "carhartt-jacket",
