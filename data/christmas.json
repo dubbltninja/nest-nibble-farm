@@ -233,19 +233,6 @@
       "discountPercent": 7
     },
     {
-      "id": "floor-lamp",
-      "name": "Floor lamp (natural wood)",
-      "price": "$61.74",
-      "priceValue": 61.74,
-      "band": "mid",
-      "description": "Modern wood shelf lamp that matches our other one to light up the other side of our living room.",
-      "image": "assets/christmas/floor-lamp.jpg",
-      "url": "https://a.co/d/fFRGPAW",
-      "listPrice": 69.99,
-      "discountPercent": 12,
-      "coupon": true
-    },
-    {
       "id": "glove-box",
       "name": "Golf cart glove box doors",
       "price": "$61.99",
