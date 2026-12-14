@@ -157,6 +157,16 @@
       "discountPercent": 9
     },
     {
+      "id": "eno-helios-straps",
+      "name": "ENO Helios ultralight hammock straps (Grey)",
+      "price": "$34.95",
+      "priceValue": 34.95,
+      "band": "under-40",
+      "description": "Ultralight 8'1\" HMPE suspension straps (pair, 300 lb, knot-free, with storage sack).",
+      "image": "assets/christmas/eno-helios-straps.jpg",
+      "url": "https://www.amazon.com/dp/B07S9H25PX"
+    },
+    {
       "id": "laser-level",
       "name": "Laser level",
       "price": "$34.99",
