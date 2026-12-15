@@ -33,18 +33,6 @@
       "url": "https://www.amazon.com/dp/B08GKXJX7Z/"
     },
     {
-      "id": "screwdriver",
-      "name": "iFixit Minnow screwdriver kit",
-      "price": "$12.71",
-      "priceValue": 12.71,
-      "band": "under-40",
-      "description": "A high quality driver and bit set for small electronics.",
-      "image": "assets/christmas/screwdriver.jpg",
-      "url": "https://a.co/d/08bqzeGU",
-      "listPrice": 14.95,
-      "discountPercent": 15
-    },
-    {
       "id": "fastener-pouch",
       "name": "Power Pro fastener pouch",
       "price": "$13.04",
@@ -58,6 +46,16 @@
       "discountPercent": 13
     },
     {
+      "id": "screwdriver",
+      "name": "iFixit Minnow screwdriver kit",
+      "price": "$14.95",
+      "priceValue": 14.95,
+      "band": "under-40",
+      "description": "A high quality driver and bit set for small electronics.",
+      "image": "assets/christmas/screwdriver.jpg",
+      "url": "https://a.co/d/08bqzeGU"
+    },
+    {
       "id": "sanding-discs",
       "name": "WORKPRO 5-inch sanding discs (150-pack)",
       "price": "$15.29",
@@ -66,8 +64,8 @@
       "description": "150-pack of 5-inch, 8-hole hook-and-loop sanding discs in 10 grits (60–600) for random orbital sanders.",
       "image": "assets/christmas/sanding-discs.jpg",
       "url": "https://www.amazon.com/dp/B07HHY6MKY?th=1",
-      "listPrice": 16.99,
-      "discountPercent": 10
+      "listPrice": 19.99,
+      "discountPercent": 24
     },
     {
       "id": "hose-valves",
@@ -127,8 +125,8 @@
     {
       "id": "fiskars-axe",
       "name": "Fiskars X14 hatchet",
-      "price": "$28.88",
-      "priceValue": 28.88,
+      "price": "$28.87",
+      "priceValue": 28.87,
       "band": "under-40",
       "description": "14\" camping hatchet I've been wanting for a while.",
       "image": "assets/christmas/fiskars-axe.jpg",
@@ -296,14 +294,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$144.60",
-      "priceValue": 144.6,
+      "price": "$144.36",
+      "priceValue": 144.36,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 14
+      "discountPercent": 15
     },
     {
       "id": "headphones",
@@ -318,8 +316,8 @@
     {
       "id": "inverter",
       "name": "36V 1800W golf cart inverter",
-      "price": "$183.22",
-      "priceValue": 183.22,
+      "price": "$183.27",
+      "priceValue": 183.27,
       "band": "over-100",
       "description": "Would turn the golf cart into a mobile power station, or a home power backup in a pinch.",
       "image": "assets/christmas/inverter.jpg?v=2",
