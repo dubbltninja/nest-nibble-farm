@@ -125,8 +125,8 @@
     {
       "id": "fiskars-axe",
       "name": "Fiskars X14 hatchet",
-      "price": "$28.87",
-      "priceValue": 28.87,
+      "price": "$28.99",
+      "priceValue": 28.99,
       "band": "under-40",
       "description": "14\" camping hatchet I've been wanting for a while.",
       "image": "assets/christmas/fiskars-axe.jpg",
@@ -140,9 +140,7 @@
       "band": "under-40",
       "description": "Quick-drying stone bath mat to put under the dog water bowl. I'm happy with whatever color/design is cheapest.",
       "image": "assets/christmas/bath-mat.jpg",
-      "url": "https://a.co/d/0fiyYlx6",
-      "listPrice": 49.99,
-      "discountPercent": 40
+      "url": "https://a.co/d/0fiyYlx6"
     },
     {
       "id": "utility-knife",
@@ -189,18 +187,6 @@
       "url": "https://a.co/d/04FE87y2"
     },
     {
-      "id": "key-rings",
-      "name": "Magnetic key rings",
-      "price": "$35.99",
-      "priceValue": 35.99,
-      "listPrice": 37.99,
-      "discountPercent": 5,
-      "band": "under-40",
-      "description": "Quick-release magnetic keychain for house and car keys.",
-      "image": "assets/christmas/key-rings.jpg",
-      "url": "https://a.co/d/2H11axZ"
-    },
-    {
       "id": "smart-outlets",
       "name": "Smart outlets with power monitoring",
       "price": "$36.99",
@@ -209,6 +195,16 @@
       "description": "Wi-Fi plugs that track wattage to help me keep tabs on energy efficiency.",
       "image": "assets/christmas/smart-outlets.jpg",
       "url": "https://www.amazon.com/dp/B0CKM8CF7N/"
+    },
+    {
+      "id": "key-rings",
+      "name": "Magnetic key rings",
+      "price": "$37.99",
+      "priceValue": 37.99,
+      "band": "under-40",
+      "description": "Quick-release magnetic keychain for house and car keys.",
+      "image": "assets/christmas/key-rings.jpg",
+      "url": "https://a.co/d/2H11axZ"
     },
     {
       "id": "coffee-canister",
@@ -223,14 +219,14 @@
     {
       "id": "red-dot",
       "name": "Mini red dot sight",
-      "price": "$55.99",
-      "priceValue": 55.99,
+      "price": "$56.99",
+      "priceValue": 56.99,
       "band": "mid",
       "description": "Compact motion-awake red dot for my .22.",
       "image": "assets/christmas/red-dot.jpg",
       "url": "https://a.co/d/0a5807ts",
       "listPrice": 59.99,
-      "discountPercent": 7
+      "discountPercent": 5
     },
     {
       "id": "glove-box",
@@ -294,14 +290,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$144.60",
-      "priceValue": 144.6,
+      "price": "$152.55",
+      "priceValue": 152.55,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 14
+      "discountPercent": 10
     },
     {
       "id": "headphones",
