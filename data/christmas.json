@@ -35,15 +35,15 @@
     {
       "id": "fastener-pouch",
       "name": "Power Pro fastener pouch",
-      "price": "$13.04",
-      "priceValue": 13.04,
+      "price": "$12.60",
+      "priceValue": 12.60,
       "band": "under-40",
       "description": "Spring-loaded clip-on pouch for screws, nails, and small fasteners.",
       "image": "assets/christmas/fastener-pouch.jpg",
       "url": "https://a.co/d/0c935hyr",
       "options": "Size: Small",
       "listPrice": 14.97,
-      "discountPercent": 13
+      "discountPercent": 16
     },
     {
       "id": "screwdriver",
@@ -86,8 +86,8 @@
       "description": "Rubber-coated heavy-duty hooks to help keep my tools organized.",
       "image": "assets/christmas/garage-hooks.jpg",
       "url": "https://a.co/d/00RrbzHz",
-      "listPrice": 20.19,
-      "discountPercent": 6
+      "listPrice": 19.99,
+      "discountPercent": 5
     },
     {
       "id": "zippo-hand-warmer",
@@ -268,7 +268,7 @@
       "name": "Craftsman oscillating multi-tool kit",
       "price": "$79.00",
       "priceValue": 79.0,
-      "listPrice": 139.11,
+      "listPrice": 137.65,
       "discountPercent": 43,
       "band": "mid",
       "description": "Oscillating tool kit with battery and charger for more construction projects.",
@@ -278,10 +278,10 @@
     {
       "id": "craftsman-vac",
       "name": "Craftsman V20 cordless wet/dry vac (2-gallon)",
-      "price": "$95.00",
-      "priceValue": 95.0,
+      "price": "$95.46",
+      "priceValue": 95.46,
       "listPrice": 139.0,
-      "discountPercent": 32,
+      "discountPercent": 31,
       "band": "mid",
       "description": "2-gallon cordless wet/dry shop vac with 7-foot hose and on-board accessory storage (V20 bare tool, battery sold separately).",
       "image": "assets/christmas/craftsman-vac.jpg",
@@ -290,14 +290,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$144.43",
-      "priceValue": 144.43,
+      "price": "$148.62",
+      "priceValue": 148.62,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 15
+      "discountPercent": 12
     },
     {
       "id": "headphones",
