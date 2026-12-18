@@ -16,8 +16,8 @@
       "price": "$12.29",
       "priceValue": 12.29,
       "band": "under-40",
-      "listPrice": 13.79,
-      "discountPercent": 11,
+      "listPrice": 13.49,
+      "discountPercent": 9,
       "description": "64GB storage card for a farm camera.",
       "image": "assets/christmas/micro-sd.jpg",
       "url": "https://a.co/d/0bWTIQ6b"
@@ -219,14 +219,12 @@
     {
       "id": "red-dot",
       "name": "Mini red dot sight",
-      "price": "$56.99",
-      "priceValue": 56.99,
+      "price": "$57.99",
+      "priceValue": 57.99,
       "band": "mid",
       "description": "Compact motion-awake red dot for my .22.",
       "image": "assets/christmas/red-dot.jpg",
-      "url": "https://a.co/d/0a5807ts",
-      "listPrice": 59.99,
-      "discountPercent": 5
+      "url": "https://a.co/d/0a5807ts"
     },
     {
       "id": "glove-box",
@@ -278,10 +276,10 @@
     {
       "id": "craftsman-vac",
       "name": "Craftsman V20 cordless wet/dry vac (2-gallon)",
-      "price": "$95.46",
-      "priceValue": 95.46,
+      "price": "$95.00",
+      "priceValue": 95.00,
       "listPrice": 139.0,
-      "discountPercent": 31,
+      "discountPercent": 32,
       "band": "mid",
       "description": "2-gallon cordless wet/dry shop vac with 7-foot hose and on-board accessory storage (V20 bare tool, battery sold separately).",
       "image": "assets/christmas/craftsman-vac.jpg",
@@ -290,14 +288,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$148.62",
-      "priceValue": 148.62,
+      "price": "$146.18",
+      "priceValue": 146.18,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 12
+      "discountPercent": 14
     },
     {
       "id": "headphones",
