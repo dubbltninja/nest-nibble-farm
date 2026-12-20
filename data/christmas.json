@@ -35,8 +35,8 @@
     {
       "id": "fastener-pouch",
       "name": "Power Pro fastener pouch",
-      "price": "$12.60",
-      "priceValue": 12.60,
+      "price": "$12.59",
+      "priceValue": 12.59,
       "band": "under-40",
       "description": "Spring-loaded clip-on pouch for screws, nails, and small fasteners.",
       "image": "assets/christmas/fastener-pouch.jpg",
@@ -135,12 +135,14 @@
     {
       "id": "bath-mat",
       "name": "Stone bath mat",
-      "price": "$29.98",
-      "priceValue": 29.98,
+      "price": "$29.99",
+      "priceValue": 29.99,
       "band": "under-40",
       "description": "Quick-drying stone bath mat to put under the dog water bowl. I'm happy with whatever color/design is cheapest.",
       "image": "assets/christmas/bath-mat.jpg",
-      "url": "https://a.co/d/0fiyYlx6"
+      "url": "https://a.co/d/0fiyYlx6",
+      "listPrice": 49.99,
+      "discountPercent": 40
     },
     {
       "id": "utility-knife",
@@ -288,14 +290,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$148.62",
-      "priceValue": 148.62,
+      "price": "$155.86",
+      "priceValue": 155.86,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 12
+      "discountPercent": 8
     },
     {
       "id": "headphones",
