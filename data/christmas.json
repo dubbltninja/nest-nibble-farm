@@ -35,15 +35,15 @@
     {
       "id": "fastener-pouch",
       "name": "Power Pro fastener pouch",
-      "price": "$12.59",
-      "priceValue": 12.59,
+      "price": "$12.67",
+      "priceValue": 12.67,
       "band": "under-40",
       "description": "Spring-loaded clip-on pouch for screws, nails, and small fasteners.",
       "image": "assets/christmas/fastener-pouch.jpg",
       "url": "https://a.co/d/0c935hyr",
       "options": "Size: Small",
       "listPrice": 14.97,
-      "discountPercent": 16
+      "discountPercent": 15
     },
     {
       "id": "screwdriver",
@@ -125,8 +125,8 @@
     {
       "id": "fiskars-axe",
       "name": "Fiskars X14 hatchet",
-      "price": "$28.99",
-      "priceValue": 28.99,
+      "price": "$28.98",
+      "priceValue": 28.98,
       "band": "under-40",
       "description": "14\" camping hatchet I've been wanting for a while.",
       "image": "assets/christmas/fiskars-axe.jpg",
@@ -290,8 +290,8 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$148.64",
-      "priceValue": 148.64,
+      "price": "$148.82",
+      "priceValue": 148.82,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
@@ -312,8 +312,8 @@
     {
       "id": "inverter",
       "name": "36V 1800W golf cart inverter",
-      "price": "$183.27",
-      "priceValue": 183.27,
+      "price": "$194.29",
+      "priceValue": 194.29,
       "band": "over-100",
       "description": "Would turn the golf cart into a mobile power station, or a home power backup in a pinch.",
       "image": "assets/christmas/inverter.jpg?v=2",
