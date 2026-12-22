@@ -99,8 +99,8 @@
     {
       "id": "grooming-kit",
       "name": "12-piece grooming kit",
-      "price": "$43.99",
-      "priceValue": 43.99,
+      "price": "$45.99",
+      "priceValue": 45.99,
       "band": "mid",
       "description": "Grooming set with an organizer tote bag, pink and grey.",
       "image": "assets/lindsey/grooming-kit.jpg",
@@ -148,18 +148,6 @@
       "url": "https://www.sullivansupply.com/product/fluffy-cows-melatonin-supplement-32oz-bottle/"
     },
     {
-      "id": "bathroom-cabinet",
-      "name": "Bathroom storage cabinet",
-      "price": "$93.49",
-      "priceValue": 93.49,
-      "listPrice": 109.99,
-      "discountPercent": 15,
-      "band": "mid",
-      "description": "Tall storage cabinet with barn doors and a drawer.",
-      "image": "assets/lindsey/bathroom-cabinet.jpg",
-      "url": "https://a.co/d/0iAtMemW"
-    },
-    {
       "id": "willa-booties",
       "name": "Willa insulated waterproof booties",
       "price": "$99.99",
@@ -170,6 +158,16 @@
       "image": "assets/lindsey/willa-booties.jpg",
       "url": "https://bluecitynyc.com/products/hunter-boot-hw-willa-1?variant=42573167657023",
       "pick": true
+    },
+    {
+      "id": "bathroom-cabinet",
+      "name": "Bathroom storage cabinet",
+      "price": "$109.99",
+      "priceValue": 109.99,
+      "band": "over-100",
+      "description": "Tall storage cabinet with barn doors and a drawer.",
+      "image": "assets/lindsey/bathroom-cabinet.jpg",
+      "url": "https://a.co/d/0iAtMemW"
     },
     {
       "id": "carhartt-jacket",

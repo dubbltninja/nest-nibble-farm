@@ -35,8 +35,8 @@
     {
       "id": "fastener-pouch",
       "name": "Power Pro fastener pouch",
-      "price": "$12.67",
-      "priceValue": 12.67,
+      "price": "$12.65",
+      "priceValue": 12.65,
       "band": "under-40",
       "description": "Spring-loaded clip-on pouch for screws, nails, and small fasteners.",
       "image": "assets/christmas/fastener-pouch.jpg",
@@ -123,8 +123,8 @@
     {
       "id": "fiskars-axe",
       "name": "Fiskars X14 hatchet",
-      "price": "$28.98",
-      "priceValue": 28.98,
+      "price": "$29.47",
+      "priceValue": 29.47,
       "band": "under-40",
       "description": "14\" camping hatchet I've been wanting for a while.",
       "image": "assets/christmas/fiskars-axe.jpg",
@@ -165,18 +165,6 @@
       "url": "https://www.amazon.com/dp/B07S9H25PX"
     },
     {
-      "id": "laser-level",
-      "name": "Laser level",
-      "price": "$34.99",
-      "priceValue": 34.99,
-      "band": "under-40",
-      "description": "Pocket green laser for hanging pictures and home DIY.",
-      "image": "assets/christmas/laser-level.jpg",
-      "url": "https://a.co/d/042W5ovt",
-      "listPrice": 49.97,
-      "discountPercent": 30
-    },
-    {
       "id": "hose-connect",
       "name": "Brass hose quick connects",
       "price": "$34.99",
@@ -205,6 +193,18 @@
       "description": "Quick-release magnetic keychain for house and car keys.",
       "image": "assets/christmas/key-rings.jpg",
       "url": "https://a.co/d/2H11axZ"
+    },
+    {
+      "id": "laser-level",
+      "name": "Laser level",
+      "price": "$39.99",
+      "priceValue": 39.99,
+      "band": "under-40",
+      "description": "Pocket green laser for hanging pictures and home DIY.",
+      "image": "assets/christmas/laser-level.jpg",
+      "url": "https://a.co/d/042W5ovt",
+      "listPrice": 49.97,
+      "discountPercent": 20
     },
     {
       "id": "coffee-canister",
@@ -288,14 +288,14 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$151.15",
-      "priceValue": 151.15,
+      "price": "$148.64",
+      "priceValue": 148.64,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 11
+      "discountPercent": 12
     },
     {
       "id": "headphones",
