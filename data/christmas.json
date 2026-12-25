@@ -35,15 +35,15 @@
     {
       "id": "fastener-pouch",
       "name": "Power Pro fastener pouch",
-      "price": "$12.65",
-      "priceValue": 12.65,
+      "price": "$12.64",
+      "priceValue": 12.64,
       "band": "under-40",
       "description": "Spring-loaded clip-on pouch for screws, nails, and small fasteners.",
       "image": "assets/christmas/fastener-pouch.jpg",
       "url": "https://a.co/d/0c935hyr",
       "options": "Size: Small",
       "listPrice": 14.97,
-      "discountPercent": 15
+      "discountPercent": 16
     },
     {
       "id": "screwdriver",
@@ -54,18 +54,6 @@
       "description": "A high quality driver and bit set for small electronics.",
       "image": "assets/christmas/screwdriver.jpg",
       "url": "https://a.co/d/08bqzeGU"
-    },
-    {
-      "id": "sanding-discs",
-      "name": "WORKPRO 5-inch sanding discs (150-pack)",
-      "price": "$15.29",
-      "priceValue": 15.29,
-      "band": "under-40",
-      "description": "150-pack of 5-inch, 8-hole hook-and-loop sanding discs in 10 grits (60–600) for random orbital sanders.",
-      "image": "assets/christmas/sanding-discs.jpg",
-      "url": "https://www.amazon.com/dp/B07HHY6MKY?th=1",
-      "listPrice": 19.99,
-      "discountPercent": 24
     },
     {
       "id": "hose-valves",
@@ -99,13 +87,21 @@
       "options": "Color: Chrome"
     },
     {
+      "id": "sanding-discs",
+      "name": "WORKPRO 5-inch sanding discs (150-pack)",
+      "price": "$19.99",
+      "priceValue": 19.99,
+      "band": "under-40",
+      "description": "150-pack of 5-inch, 8-hole hook-and-loop sanding discs in 10 grits (60–600) for random orbital sanders.",
+      "image": "assets/christmas/sanding-discs.jpg",
+      "url": "https://www.amazon.com/dp/B07HHY6MKY?th=1"
+    },
+    {
       "id": "tweezers",
       "name": "CIVIVI Tac-N-Tweeze tweezers",
-      "price": "$23.40",
-      "priceValue": 23.4,
+      "price": "$26.50",
+      "priceValue": 26.5,
       "band": "under-40",
-      "listPrice": 31.2,
-      "discountPercent": 25,
       "description": "Retractable keychain precision tweezers with a leather sheath.",
       "image": "assets/christmas/tweezers.jpg",
       "url": "https://a.co/d/07oHE90l"
@@ -123,8 +119,8 @@
     {
       "id": "fiskars-axe",
       "name": "Fiskars X14 hatchet",
-      "price": "$29.47",
-      "priceValue": 29.47,
+      "price": "$29.46",
+      "priceValue": 29.46,
       "band": "under-40",
       "description": "14\" camping hatchet I've been wanting for a while.",
       "image": "assets/christmas/fiskars-axe.jpg",
@@ -288,20 +284,20 @@
     {
       "id": "circular-saw",
       "name": "Craftsman brushless circular saw (7¼ inch)",
-      "price": "$148.64",
-      "priceValue": 148.64,
+      "price": "$146.69",
+      "priceValue": 146.69,
       "band": "over-100",
       "description": "RP 7-1/4 inch cordless saw, would definitely get a lot of use out of this with all our projects.",
       "image": "assets/christmas/circular-saw.jpg",
       "url": "https://a.co/d/07ftPWhS",
       "listPrice": 169.0,
-      "discountPercent": 12
+      "discountPercent": 13
     },
     {
       "id": "headphones",
       "name": "FiiO FT1 headphones",
-      "price": "$159.99",
-      "priceValue": 159.99,
+      "price": "$164.99",
+      "priceValue": 164.99,
       "band": "over-100",
       "description": "A premium set of over-ears with solid wood cups and 60mm drivers that excel in sub-bass performance.",
       "image": "assets/christmas/headphones.jpg",
